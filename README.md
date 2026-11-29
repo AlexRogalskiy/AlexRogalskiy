@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [FastLanes: Next-gen File Format [pdf]](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
-- [Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-- [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
-- [Google&#39;s DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-- [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
-- [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
-- [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero)
-- [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
-- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/)
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+- [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+- [Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#39;s EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
+- [Cryptography Incident Review Group](https://cirg.org/)
+- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

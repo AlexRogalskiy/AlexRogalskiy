@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Manchester United v Brentford buildup, Premier League news and more – matchday live](https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live)
-- [Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing](https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing)
-- [South Africa have pushed the limits of rugby – time to show they still have the edge](https://www.theguardian.com/sport/2026/nov/28/south-africa-france-nations-championship-grand-final-rugby-union)
-- [The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins](https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema)
-- [Brit-splaining Botham and the impossible task of defining a sporting life without limits | Will Woodward](https://www.theguardian.com/sport/2026/nov/28/brit-splaining-ian-botham-sporting-life-without-limits)
-- [Unpaid TV licence or cycling on pavement could bar people from settling in UK](https://www.theguardian.com/uk-news/2026/nov/28/new-immigration-rules-uk-unpaid-tv-licence-cycling-pavement-adult-convictions)
-- [‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)
-- [Basque to the future: Andoni Iraola fired up for first Merseyside derby](https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league)
-- [The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack](https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league)
-- [Village plea for replacement Royal Mail postbox hits the rocks &lpar;literally&rpar;](https://www.theguardian.com/business/2026/nov/28/mystery-of-the-missing-mailbox-oyal-mail-postbox-falls-on-stony-ground)
+- [Australia v England: fourth men’s Twenty20 cricket international – live](https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live)
+- [Merseyside derby buildup and Arsenal face off with Manchester City – matchday live](https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live)
+- [From stocking fillers to showstoppers: 19 gifts we’re loving right now – all on offer for Black Friday](https://www.theguardian.com/thefilter/2026/nov/29/best-black-friday-deals-christmas-gifts-uk)
+- [Blue Planet fund honouring David Attenborough appears to be cut by £200m](https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut)
+- [Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes](https://www.theguardian.com/food/2026/nov/29/vegetarian-christmas-side-dish-recipes-centrepieces-roast-celeriac-potato-kugel-sichuan-confit-carrots-sprout-slaw-helen-graham)
+- [‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime](https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime)
+- [The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield](https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism)
+- [Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw](https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one)
+- [Beach Boys co-founder and singer, Mike Love, dies aged 85](https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85)
+- [‘Historic moment’ as Europe to decide on continent’s first human space programme](https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

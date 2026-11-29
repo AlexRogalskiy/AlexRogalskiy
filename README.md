@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: Semantic Zoom, a Mac app that rewrites text into natural English](https://www.semantic-zoom.com/)
-- [Show HN: Cathedral Lab is an intelligence utility application](https://github.com/cathedral-cathedral-lab/CATHEDRAL-LAB)
-- [Ask HN: How do you maintain APIs](https://news.ycombinator.com/item?id=50676068)
-- [DoItNow: Daily Tasks and Focus](https://play.google.com/store/apps/details?id=com.afterwards.doitnow&hl=en_US)
-- [Fede&#39;s Guide to Type Systems: From Generics to Dependent Types](https://federicocarrone.com/articles/type-systems/)
-- [macOS but Better [video]](https://www.youtube.com/watch?v=abLEkywTtD4)
-- [Apex Neural Studio v1.0 – 100% offline local GGUF workstation for Windows](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0)
-- [Pica: Local 2D vector design and animation MCP server &lpar;Bun, SVG, raw CDP&rpar;](https://github.com/nadeeshafdo/pica)
-- [Refusals and Fallback of Anthropic Models](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)
-- [SAP hit by hack: source code modified](https://www.techzine.eu/news/security/146116/sap-hit-by-hack-source-code-modified/)
+- [Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator](https://counciltaxcost.co.uk/tools)
+- [Top Cobalt Miner Congo to Ban Exports Again as Prices Fall](https://www.bloomberg.com/news/articles/2026-11-23/top-cobalt-producer-congo-will-ban-exports-again-as-prices-slide)
+- [Why Mercedes Is Trying to Build an EV Battery Without Cobalt](https://www.autoweek.com/news/a74444024/mercedes-trying-to-build-ev-battery-without-cobalt/)
+- [AgentTrust KYE – 6 days of probing remote MCP servers &lpar;41% &gt; 500ms&rpar;](https://github.com/heroson86462-hsnu/agenttrust-kye)
+- [Show HN: Sylence – match your tinnitus pitch, then hear noise notched at it](https://sylence.app/tinnitus-frequency-finder/)
+- [Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile](https://github.com/userisaziz/google-maps-leads-scraper)
+- [North Korea built the best army of hackers](https://www.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst)
+- [Ask HN: Will Intel Succeeded?](https://news.ycombinator.com/item?id=50686335)
+- [Starmind: Shooting the AI datacenter into space. Why?](https://neatread.net/starmind-shooting-the-ai-datacenter-into-space-why)
+- [Australia&#39;s duty of care law lets platforms assess their own safety risks](https://ajaychavda.com/blog/australia-s-duty-of-care-law-lets-platforms-assess-their-own-safety-risks)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

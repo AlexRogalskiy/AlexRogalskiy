@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
-- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
-- [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-- [Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#39;s EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
-- [Cryptography Incident Review Group](https://cirg.org/)
-- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+- [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
+- [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
+- [Sudoku&#39;s Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+- [Lessons from Charlie Munger&#39;s Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
+- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
+- [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

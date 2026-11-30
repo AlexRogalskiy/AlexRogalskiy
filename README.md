@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator](https://counciltaxcost.co.uk/tools)
-- [Top Cobalt Miner Congo to Ban Exports Again as Prices Fall](https://www.bloomberg.com/news/articles/2026-11-23/top-cobalt-producer-congo-will-ban-exports-again-as-prices-slide)
-- [Why Mercedes Is Trying to Build an EV Battery Without Cobalt](https://www.autoweek.com/news/a74444024/mercedes-trying-to-build-ev-battery-without-cobalt/)
-- [AgentTrust KYE – 6 days of probing remote MCP servers &lpar;41% &gt; 500ms&rpar;](https://github.com/heroson86462-hsnu/agenttrust-kye)
-- [Show HN: Sylence – match your tinnitus pitch, then hear noise notched at it](https://sylence.app/tinnitus-frequency-finder/)
-- [Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile](https://github.com/userisaziz/google-maps-leads-scraper)
-- [North Korea built the best army of hackers](https://www.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst)
-- [Ask HN: Will Intel Succeeded?](https://news.ycombinator.com/item?id=50686335)
-- [Starmind: Shooting the AI datacenter into space. Why?](https://neatread.net/starmind-shooting-the-ai-datacenter-into-space-why)
-- [Australia&#39;s duty of care law lets platforms assess their own safety risks](https://ajaychavda.com/blog/australia-s-duty-of-care-law-lets-platforms-assess-their-own-safety-risks)
+- [Rebuilding the Internet from Scratch](https://github.com/plainprince/pwb)
+- [Software Is Engineering Now](https://rdrn.me/software-engineering/)
+- [Navigating the hardware supercycle and impact on Scaleway pricing](https://www.scaleway.com/en/blog/navigating-the-hardware-supercycle-and-impact-on-scaleway-pricing/)
+- [Thief in Canada forgets smart glasses can record him, films own theft](https://www.indiatoday.in/trending-news/story/thief-in-canada-steals-smart-glasses-forgets-they-can-record-him-police-release-video-3049484-2026-11-29)
+- [Bel-0 is the first end-to-end encrypted LLM](https://bel.belfortlabs.com/about)
+- [Show HN: Open-Source Shadcn Chart Generator](https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator)
+- [Open source extension to save AI chats locally or on Obsidian](https://github.com/mdrzn/getAnamne)
+- [Gram 3.6.1 Released](https://gram-editor.com/posts/release-3.6.1/)
+- [I think I have AIpolar disorder](https://kudmitry.com/articles/i-think-i-have-aipolar-disorder/)
+- [Show HN: macOS-style QoS for the Linux desktop](https://github.com/dipankar/lindesk)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Australia v England: fourth men’s Twenty20 cricket international – live](https://www.theguardian.com/sport/live/2026/nov/29/australia-v-england-fourth-cricket-t20-international-live)
-- [Merseyside derby buildup and Arsenal face off with Manchester City – matchday live](https://www.theguardian.com/football/live/2026/nov/29/merseyside-derby-buildup-and-arsenal-face-off-with-manchester-city-matchday-live)
-- [From stocking fillers to showstoppers: 19 gifts we’re loving right now – all on offer for Black Friday](https://www.theguardian.com/thefilter/2026/nov/29/best-black-friday-deals-christmas-gifts-uk)
-- [Blue Planet fund honouring David Attenborough appears to be cut by £200m](https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut)
-- [Roast celeriac, potato kugel, Sichuan confit carrots and sprout slaw: Helen Graham’s vegetarian Christmas sides – recipes](https://www.theguardian.com/food/2026/nov/29/vegetarian-christmas-side-dish-recipes-centrepieces-roast-celeriac-potato-kugel-sichuan-confit-carrots-sprout-slaw-helen-graham)
-- [‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime](https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime)
-- [The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield](https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism)
-- [Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw](https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one)
-- [Beach Boys co-founder and singer, Mike Love, dies aged 85](https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85)
-- [‘Historic moment’ as Europe to decide on continent’s first human space programme](https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa)
+- [Stock markets head for worst month since March after tech stock wobble – business live](https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates)
+- [Sánchez resigns as Spanish Socialists leader after election defeat – Europe live](https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news)
+- [Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live](https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates)
+- [‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures](https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future)
+- [Vistry shares plunge as housebuilder seeks £500m cash injection](https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss)
+- [El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap](https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap)
+- [Cold comfort: what to wear with a cardigan](https://www.theguardian.com/fashion/gallery/2026/nov/30/what-to-wear-with-a-cardigan)
+- [Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs)
+- [‘I find immense comfort’: why Uncut Gems is my feelgood movie](https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie)
+- [Early Cranes review – 1980s wartime fable set in a Kyrgyz village is a wonderfully sunlit rural fantasy](https://www.theguardian.com/film/2026/nov/30/early-cranes-review-kyrgyz-drama-1980)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

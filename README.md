@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Rebuilding the Internet from Scratch](https://github.com/plainprince/pwb)
-- [Software Is Engineering Now](https://rdrn.me/software-engineering/)
-- [Navigating the hardware supercycle and impact on Scaleway pricing](https://www.scaleway.com/en/blog/navigating-the-hardware-supercycle-and-impact-on-scaleway-pricing/)
-- [Thief in Canada forgets smart glasses can record him, films own theft](https://www.indiatoday.in/trending-news/story/thief-in-canada-steals-smart-glasses-forgets-they-can-record-him-police-release-video-3049484-2026-11-29)
-- [Bel-0 is the first end-to-end encrypted LLM](https://bel.belfortlabs.com/about)
-- [Show HN: Open-Source Shadcn Chart Generator](https://github.com/ShadcnDeck/chartcn-shadcn-chart-generator)
-- [Open source extension to save AI chats locally or on Obsidian](https://github.com/mdrzn/getAnamne)
-- [Gram 3.6.1 Released](https://gram-editor.com/posts/release-3.6.1/)
-- [I think I have AIpolar disorder](https://kudmitry.com/articles/i-think-i-have-aipolar-disorder/)
-- [Show HN: macOS-style QoS for the Linux desktop](https://github.com/dipankar/lindesk)
+- [Show HN: TabPFN-4, a subquadratic tabular foundation models with sota perfs](https://priorlabs.ai/blog-posts/tabpfn-4)
+- [Writing for Learning](https://www.bendirt.com/writing-for-learning/)
+- [Immunological Signatures with Chronic Illnesses After Covid-19 Vaccination](https://www.medrxiv.org/content/10.1101/2025.02.18.25322379v1)
+- [Show HN: Fretlark – Open-source Guitar Pro alternative with shareable tabs](https://fretlark.com/)
+- [AWS Greenlight creates proven rules and boundaries that agents can&#39;t work around](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents)
+- [Rinero Payment Wallet App](https://rinero.app)
+- [Is it time to scrap non-competes?](https://thehustle.co/originals/have-we-seen-the-last-of-noncompetes)
+- [The collapse of the Trump crypto empire](https://popular.info/p/the-collapse-of-the-trump-crypto)
+- [Nvidia and AWS Bring Vera Rubin to General Availability on Amazon EC2](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
+- [Ford Plans to Stop Making Cars in Germany After Almost a Century](https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

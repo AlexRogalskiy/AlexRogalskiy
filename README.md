@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Stock markets head for worst month since March after tech stock wobble – business live](https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates)
-- [Sánchez resigns as Spanish Socialists leader after election defeat – Europe live](https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news)
-- [Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live](https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates)
-- [‘There’s a lot of nihilism’: debt-laden Derby students fear for their futures](https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future)
-- [Vistry shares plunge as housebuilder seeks £500m cash injection](https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss)
-- [El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap](https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap)
-- [Cold comfort: what to wear with a cardigan](https://www.theguardian.com/fashion/gallery/2026/nov/30/what-to-wear-with-a-cardigan)
-- [Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’](https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs)
-- [‘I find immense comfort’: why Uncut Gems is my feelgood movie](https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie)
-- [Early Cranes review – 1980s wartime fable set in a Kyrgyz village is a wonderfully sunlit rural fantasy](https://www.theguardian.com/film/2026/nov/30/early-cranes-review-kyrgyz-drama-1980)
+- [Ukraine v England: Women’s World Cup playoff first leg – live](https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live)
+- [Democrats pick Chuck Schumer for Senate leader despite progressive challenge](https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer)
+- [It’s time for Burnham to choose his poison at Thames Water | Nils Pratley](https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water)
+- [OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)
+- [Tiger Woods insists golf needed the changes LIV forced but regrets ‘ugly’ way it happened](https://www.theguardian.com/sport/2026/dec/01/tiger-woods-golf-needed-liv-changes-but-regrets-ugly-scenario)
+- [Premier League news: Arteta insists Arsenal are owed ‘a lot’ over referee decisions](https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton)
+- [The Pelicot Trial: all of society is in the dock for this horrifying, all-star feat of verbatim theatre](https://www.theguardian.com/stage/2026/dec/01/the-pelicot-trial-review-county-hall-gisele-kate-winslet-brian-cox)
+- [Share your memories and tributes to Michael Caine](https://www.theguardian.com/film/2026/dec/01/share-your-memories-and-tributes-of-michael-caine)
+- [Finding ways to eat fish sustainably and protect our oceans | Letters](https://www.theguardian.com/environment/2026/dec/01/finding-ways-to-eat-fish-sustainably-and-protect-our-oceans)
+- [‘Earned settlement’ changes risk making more families homeless | Letters](https://www.theguardian.com/society/2026/dec/01/earned-settlement-changes-risk-making-more-families-homeless)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)
-- [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
-- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
-- [Sudoku&#39;s Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- [Lessons from Charlie Munger&#39;s Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
-- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
-- [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
+- [Michael Caine Has Died](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html)
+- [Amazon Ergo](https://huggingface.co/collections/Amazon-FMR/amazon-ergo)
+- [Amazon releases its first open-weight model, Ergo](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+- [Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again](https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/)
+- [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+- [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+- [Claude&#39;s 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+- [Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
+- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
+- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

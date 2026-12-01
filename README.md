@@ -355,16 +355,16 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [AWS brings ‘AI-native’ office editing tools to its Quick assistant](https://www.computerworld.com/article/4255080/aws-brings-ai-native-office-editing-tools-to-its-quick-assistant.html)
+- [Anthropic pauses frontier model releases, seeks AI regulation](https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html)
+- [Apple v. OpenAI: Evidence is piling up and so is the spin](https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html)
+- [How Copilot customers are navigating the shift to usage-based billing](https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html)
+- [Google wants to turn Search into an AI agent that knows you, and acts for you](https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html)
+- [IT leaders need a plan for the data center backlash](https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html)
+- [OpenAI’s ‘cookie-jar’ defense against Apple takes an ironic new twist](https://www.computerworld.com/article/4254561/openais-cookie-jar-defense-against-apple-takes-an-ironic-new-twist.html)
 - [1Password data breach included some customer info, internal source code](https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html)
 - [Why SAP’s second 10,000-job overhaul in two years matters to CIOs](https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html)
 - [Who wants a lamp that wants to be wanted?](https://www.computerworld.com/article/4251660/who-wants-a-lamp-that-wants-to-be-wanted.html)
-- [OpenAI’s GPT‑6.2 correction means you get less AI for the same fee](https://www.computerworld.com/article/4253890/openais-gpt%e2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee-2.html)
-- [Microsoft 365 Backup retention period extended to ten years](https://www.computerworld.com/article/4254127/microsoft-365-backup-extends-retention-period-from-two-to-ten-years.html)
-- [Microsoft sets one-hour recovery goal after worst-ever M365 outage](https://www.computerworld.com/article/4253555/microsoft-sets-one-hour-recovery-goal-after-worst-ever-m365-outage.html)
-- [Why the Blue Tsunami may help Microsoft](https://www.computerworld.com/article/4251640/why-the-blue-tsunami-may-help-microsoft.html)
-- [Anthropic lets you install Claude ‘artifacts’ as Mac apps](https://www.computerworld.com/article/4253109/anthropic-lets-you-install-claude-artifacts-as-mac-apps.html)
-- [Got a Pixel 10 or Pixel 11? Get instant access to Google’s new Create My Widget system](https://www.computerworld.com/article/4250434/google-pixel-create-my-widget.html)
-- [OpenClaw launches an AI performance benchmark that it argues is more realistic than others](https://www.computerworld.com/article/4252841/openclaw-launches-an-ai-performance-benchmark-that-it-argues-is-more-realistic-than-others.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

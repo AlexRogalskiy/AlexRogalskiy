@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Michael Caine Has Died](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html)
-- [Amazon Ergo](https://huggingface.co/collections/Amazon-FMR/amazon-ergo)
-- [Amazon releases its first open-weight model, Ergo](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
-- [Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again](https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/)
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
-- [Ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
-- [Claude&#39;s 5-minute timer is 23% of your coding bill](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
-- [Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)
-- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
-- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood](https://therightsmonster.org/)
+- [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)
+- [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software)
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+- [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
+- [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
+- [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

@@ -355,6 +355,9 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [No, AI hasn’t broken iMessage’s encryption, but here’s what it did find](https://www.computerworld.com/article/4255820/no-ai-hasnt-broken-imessages-encryption-but-heres-what-it-did-find.html)
+- [A fast fix for an annoying new Android AI intrusion](https://www.computerworld.com/article/4254681/android-ai-intrusion.html)
+- [Google Authenticator outage is a stark reminder of the hazards of dependence on a single source](https://www.computerworld.com/article/4255504/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source-2.html)
 - [AWS brings ‘AI-native’ office editing tools to its Quick assistant](https://www.computerworld.com/article/4255080/aws-brings-ai-native-office-editing-tools-to-its-quick-assistant.html)
 - [Anthropic pauses frontier model releases, seeks AI regulation](https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html)
 - [Apple v. OpenAI: Evidence is piling up and so is the spin](https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html)
@@ -362,9 +365,6 @@
 - [Google wants to turn Search into an AI agent that knows you, and acts for you](https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html)
 - [IT leaders need a plan for the data center backlash](https://www.computerworld.com/article/4251677/it-leaders-need-a-plan-for-the-data-center-backlash.html)
 - [OpenAI’s ‘cookie-jar’ defense against Apple takes an ironic new twist](https://www.computerworld.com/article/4254561/openais-cookie-jar-defense-against-apple-takes-an-ironic-new-twist.html)
-- [1Password data breach included some customer info, internal source code](https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html)
-- [Why SAP’s second 10,000-job overhaul in two years matters to CIOs](https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html)
-- [Who wants a lamp that wants to be wanted?](https://www.computerworld.com/article/4251660/who-wants-a-lamp-that-wants-to-be-wanted.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

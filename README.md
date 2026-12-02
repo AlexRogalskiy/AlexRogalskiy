@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: TabPFN-4, a subquadratic tabular foundation models with sota perfs](https://priorlabs.ai/blog-posts/tabpfn-4)
-- [Writing for Learning](https://www.bendirt.com/writing-for-learning/)
-- [Immunological Signatures with Chronic Illnesses After Covid-19 Vaccination](https://www.medrxiv.org/content/10.1101/2025.02.18.25322379v1)
-- [Show HN: Fretlark – Open-source Guitar Pro alternative with shareable tabs](https://fretlark.com/)
-- [AWS Greenlight creates proven rules and boundaries that agents can&#39;t work around](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents)
-- [Rinero Payment Wallet App](https://rinero.app)
-- [Is it time to scrap non-competes?](https://thehustle.co/originals/have-we-seen-the-last-of-noncompetes)
-- [The collapse of the Trump crypto empire](https://popular.info/p/the-collapse-of-the-trump-crypto)
-- [Nvidia and AWS Bring Vera Rubin to General Availability on Amazon EC2](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
-- [Ford Plans to Stop Making Cars in Germany After Almost a Century](https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html)
+- [Simplifier – Experiments in making materials, tools, and technology from scratch](https://simplifier.neocities.org)
+- [CUDA Compilation Multiverse: Exploring Kernel Fusion Strategies for GPU DBMS [pdf]](https://www.vldb.org/pvldb/vol19/p4658-schule.pdf)
+- [Legacy app can&#39;t &quot;just add AI.&quot;](https://github.com/OWASP/legacy2mcp)
+- [Show HN: ForAgent – Private phone numbers for AI agents to call each other](https://foragent.io)
+- [Industrialized Quantum-Grade Protection for Critical Infrastructure](https://www.zerothird.com/)
+- [Apple Strikes Siri AI Deals with News Outlets Including CNN, LA Times](https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/)
+- [Speed up code reviews by derisking them: open sourcing Trellis](https://grovehq.com/blog/trellis-open-source)
+- [on Carbone: Or how a restaurant converts money into status](https://notnottalmud.substack.com/p/on-carbone-or-how-a-restaurant-converts)
+- [2026 Saudi Arabia–United States Nuclear Deal](https://en.wikipedia.org/wiki/2026_Saudi_Arabia%E2%80%93United_States_nuclear_deal)
+- [PanoScroll – Fresh Street Views](https://panoscroll.mapcomplete.org/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

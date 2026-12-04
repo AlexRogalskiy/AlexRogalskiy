@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- [The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood](https://therightsmonster.org/)
-- [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)
-- [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software)
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
-- [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
-- [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
-- [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Certificate Transparency Search: All CT Logs, Free JSON API](https://ctlogs.dev/)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
+- [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/)
+- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+- [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
+- [How I Stopped Dreading 9000-Line PRs and Remain the Engineer](https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer)
+- [macOS 27.3: New &quot;Accessibility&quot; Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
+- [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot)
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

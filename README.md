@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live](https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates)
-- [Scottish Premiership: Durán double leads Celtic comeback, Rangers win again](https://www.theguardian.com/football/2026/dec/02/scottish-premiership-dundee-celtic-rangers-dundee-united-hearts-aberdeen)
-- [Syrian ex-general accused over chemical weapons use held in France](https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan)
-- [US appeals court allows execution of Fort Hood shooter to proceed](https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision)
-- [Ministers announce CCTV camera trial in nurseries in England](https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england)
-- [Burnham to use £20m from forgotten bank accounts and assets to help homeless families in England](https://www.theguardian.com/society/2026/dec/02/burnham-to-use-20m-from-forgotten-bank-accounts-and-assets-to-help-homeless-families-in-england)
-- [Grammy award-winning songwriter Kamille to represent UK at Eurovision](https://www.theguardian.com/tv-and-radio/2026/dec/02/grammy-songwriter-kamille-uk-eurovision-dua-lipa-raye-little-mix)
-- [Dango Ouattara stuns Arsenal and ruins Arteta’s view as Brentford earn draw](https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report)
-- [Barnes double piles on Manchester United misery for Pochettino in Newcastle win](https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report)
-- [Pedro Sánchez denies role in alleged plot targeting corruption investigations](https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations)
+- [Vatican panel rebukes Catholic church for ‘gaslighting’ abuse victims](https://www.theguardian.com/world/2026/dec/04/catholic-church-gaslighting-abuse-victims-says-vatican-child-protection-commission-report-ntwnfb)
+- [More than 260 animals die at ranch in southern California amid flood waters](https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood)
+- [‘We needed to do something with our hands, with our grief’: thousands work together to bring light back to Bondi](https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb)
+- [Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend)
+- [Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop](https://www.theguardian.com/music/2026/dec/04/slayyyter-worst-man-in-america-review)
+- [Christmas fears grow amid record flu hospitalisations in England for time of year](https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine)
+- [Burnham revives idea of levy on all households to replace BBC licence fee](https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks)
+- [Russell Brand to appeal against conviction for rape and sexual assault](https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault)
+- [Only Fools and Horses actor David Jason denies online claims of sexual misconduct](https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims)
+- [Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham](https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

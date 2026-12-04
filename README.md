@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Simplifier – Experiments in making materials, tools, and technology from scratch](https://simplifier.neocities.org)
-- [CUDA Compilation Multiverse: Exploring Kernel Fusion Strategies for GPU DBMS [pdf]](https://www.vldb.org/pvldb/vol19/p4658-schule.pdf)
-- [Legacy app can&#39;t &quot;just add AI.&quot;](https://github.com/OWASP/legacy2mcp)
-- [Show HN: ForAgent – Private phone numbers for AI agents to call each other](https://foragent.io)
-- [Industrialized Quantum-Grade Protection for Critical Infrastructure](https://www.zerothird.com/)
-- [Apple Strikes Siri AI Deals with News Outlets Including CNN, LA Times](https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/)
-- [Speed up code reviews by derisking them: open sourcing Trellis](https://grovehq.com/blog/trellis-open-source)
-- [on Carbone: Or how a restaurant converts money into status](https://notnottalmud.substack.com/p/on-carbone-or-how-a-restaurant-converts)
-- [2026 Saudi Arabia–United States Nuclear Deal](https://en.wikipedia.org/wiki/2026_Saudi_Arabia%E2%80%93United_States_nuclear_deal)
-- [PanoScroll – Fresh Street Views](https://panoscroll.mapcomplete.org/)
+- [Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE](https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/)
+- [A general-purpose solver for variational inequalities and game equilibria](https://github.com/shb20tsinghua/FiberBundle_VI)
+- [Iowa Is FuckED – The Kyle Kulinski Show [video]](https://www.youtube.com/watch?v=7Tv0kIyV67A)
+- [Tumor-freezing procedure may be as effective as surgery for early breast cancer](https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer)
+- [The &quot;Project of Software&quot; Has Always Been Complete](https://www.astralcodexten.com/p/the-project-of-software-has-always)
+- [Thoughts on frontier labs needing this data](https://tabula-labs.vercel.app/)
+- [Upgrading to post-quantum cryptography &lpar;and how to verify&rpar;](https://www.vivekchopra.com/posts/encryption-upgrade-deadline)
+- [Arkansas Has Lawyers Who Didn&#39;t Pass the Bar. Now What?](https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html)
+- [Check if your website uses post-quantum cryptography · ma.ttias.be](https://ma.ttias.be/post-quantum-checker/)
+- [Post-Quantum HTTPS Reality Check](https://est.github.io/post-quantum/#live)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

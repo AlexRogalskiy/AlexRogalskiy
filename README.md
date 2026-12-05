@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Vatican panel rebukes Catholic church for ‘gaslighting’ abuse victims](https://www.theguardian.com/world/2026/dec/04/catholic-church-gaslighting-abuse-victims-says-vatican-child-protection-commission-report-ntwnfb)
-- [More than 260 animals die at ranch in southern California amid flood waters](https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood)
-- [‘We needed to do something with our hands, with our grief’: thousands work together to bring light back to Bondi](https://www.theguardian.com/culture/2026/dec/04/we-needed-to-do-something-with-our-hands-with-our-grief-thousands-work-together-to-bring-light-back-to-bondi-ntwnfb)
-- [Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend)
-- [Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop](https://www.theguardian.com/music/2026/dec/04/slayyyter-worst-man-in-america-review)
-- [Christmas fears grow amid record flu hospitalisations in England for time of year](https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine)
-- [Burnham revives idea of levy on all households to replace BBC licence fee](https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks)
-- [Russell Brand to appeal against conviction for rape and sexual assault](https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault)
-- [Only Fools and Horses actor David Jason denies online claims of sexual misconduct](https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims)
-- [Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham](https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report)
+- [Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live](https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live)
+- [‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away](https://www.theguardian.com/society/2026/dec/05/nepal-survivor-tsunami-lost-home-livelihood)
+- [The best books of 2026](https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026)
+- [Tory selections in chaos, activists say, with only 18 of 635 candidates in place](https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates)
+- [De Zerbi is forging steel and style to offer Spurs hope before Arsenal test](https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league)
+- [Tensions rise as council ruling looms on RFU’s Twickenham concert plan](https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application)
+- [It’s Florida, Man review – stupid fun with celebrities pulling idiotic stunts](https://www.theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max)
+- [US F-16 fighter jet pilot rescued after crashing near strait of Hormuz](https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz)
+- [Snowed-in solitude in Finnish Lapland: we had a cabin on our very own island](https://www.theguardian.com/travel/2026/dec/05/finland-lapland-winter-cabin-holiday)
+- [Commandaria is a dessert wine from which island? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/05/commandaria-is-a-dessert-wine-from-which-island-the-saturday-quiz)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

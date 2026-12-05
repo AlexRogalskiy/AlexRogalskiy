@@ -355,6 +355,7 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [7 advanced Android 17 tips](https://www.computerworld.com/article/4251611/advanced-android-17-tips.html)
 - [Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide](https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html)
 - [AWS: To rein in AI costs, don’t seek the cutting edge](https://www.computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html)
 - [Mac security, agentic AI, and why governance has to come first](https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html)
@@ -364,7 +365,6 @@
 - [Google Authenticator outage is a stark reminder of the hazards of dependence on a single source](https://www.computerworld.com/article/4255504/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source-2.html)
 - [AWS brings ‘AI-native’ office editing tools to its Quick assistant](https://www.computerworld.com/article/4255080/aws-brings-ai-native-office-editing-tools-to-its-quick-assistant.html)
 - [Anthropic pauses frontier model releases, seeks AI regulation](https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html)
-- [Apple v. OpenAI: Evidence is piling up and so is the spin](https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

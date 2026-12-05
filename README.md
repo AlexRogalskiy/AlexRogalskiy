@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE](https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/)
-- [A general-purpose solver for variational inequalities and game equilibria](https://github.com/shb20tsinghua/FiberBundle_VI)
-- [Iowa Is FuckED – The Kyle Kulinski Show [video]](https://www.youtube.com/watch?v=7Tv0kIyV67A)
-- [Tumor-freezing procedure may be as effective as surgery for early breast cancer](https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer)
-- [The &quot;Project of Software&quot; Has Always Been Complete](https://www.astralcodexten.com/p/the-project-of-software-has-always)
-- [Thoughts on frontier labs needing this data](https://tabula-labs.vercel.app/)
-- [Upgrading to post-quantum cryptography &lpar;and how to verify&rpar;](https://www.vivekchopra.com/posts/encryption-upgrade-deadline)
-- [Arkansas Has Lawyers Who Didn&#39;t Pass the Bar. Now What?](https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html)
-- [Check if your website uses post-quantum cryptography · ma.ttias.be](https://ma.ttias.be/post-quantum-checker/)
-- [Post-Quantum HTTPS Reality Check](https://est.github.io/post-quantum/#live)
+- [Forge Engine – Visual 2D Game Maker Editor](https://forgeengine.space/)
+- [Out of the Muck](https://bengodfrey.dev/blog/out-of-the-muck/)
+- [Adversarial Hiring](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view)
+- [Zig: Package conflict management and build system docs](https://ziglang.org/devlog/2026/#2026-12-04)
+- [V Programming Language 0.5.3](https://github.com/vlang/v/releases/tag/0.5.3)
+- [Post-quantum RSA &lpar;terabyte key&rpar; &lpar;2017&rpar;](https://eprint.iacr.org/2017/351)
+- [The Hidden Cost of Getting Everything Right](https://www.derekthompson.org/p/what-happens-when-we-build-a-machine)
+- [Ente was built by ex Google engineer in response to project maven](https://twitter.com/Felix_Josemon/status/2129063217456628176)
+- [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.com/news/articles/c6wy48yv4xw7o)
+- [Quantum, AI, and Your Keys: You Don&#39;t Have to Do Anything](https://gno.land/r/nym-nobody777/blog:p/quantum-ai-keys)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

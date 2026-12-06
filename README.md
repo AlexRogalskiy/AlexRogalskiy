@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live](https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live)
-- [‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away](https://www.theguardian.com/society/2026/dec/05/nepal-survivor-tsunami-lost-home-livelihood)
-- [The best books of 2026](https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026)
-- [Tory selections in chaos, activists say, with only 18 of 635 candidates in place](https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates)
-- [De Zerbi is forging steel and style to offer Spurs hope before Arsenal test](https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league)
-- [Tensions rise as council ruling looms on RFU’s Twickenham concert plan](https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application)
-- [It’s Florida, Man review – stupid fun with celebrities pulling idiotic stunts](https://www.theguardian.com/tv-and-radio/2026/dec/05/its-florida-man-review-hbo-max)
-- [US F-16 fighter jet pilot rescued after crashing near strait of Hormuz](https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz)
-- [Snowed-in solitude in Finnish Lapland: we had a cabin on our very own island](https://www.theguardian.com/travel/2026/dec/05/finland-lapland-winter-cabin-holiday)
-- [Commandaria is a dessert wine from which island? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/05/commandaria-is-a-dessert-wine-from-which-island-the-saturday-quiz)
+- [North London derby awaits and Newcastle v Sunderland buildup – matchday live](https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live)
+- [‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims](https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb)
+- [‘I Believe in a Thing Called Love paid for my house and two cars’: Justin Hawkins’ honest playlist](https://www.theguardian.com/music/2026/dec/06/justin-hawkins-honest-playlist-shakin-stevens)
+- [Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin](https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna)
+- [British businessman released after 18 years’ imprisonment in Dubai](https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib)
+- [Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça](https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league)
+- [‘It’s a money-making scheme’: campaigners welcome investigation into Birmingham supported housing](https://www.theguardian.com/uk-news/2026/dec/06/campaigners-welcome-investigation-birmingham-supported-exempt-accommodation)
+- [‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy](https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy)
+- [Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack](https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine)
+- [What really happened when Fury and Joshua sparred at a Finchley gym?](https://www.theguardian.com/sport/2026/dec/06/what-really-happened-when-fury-and-joshua-sparred-at-a-finchley-gym)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

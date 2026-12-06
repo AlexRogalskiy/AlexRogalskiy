@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
-- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-- [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html)
-- [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
-- [FreeHand](https://microsoft.github.io/FreeHand/)
-- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
-- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)
-- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)
+- [Intel confirms unfixable Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+- [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+- [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB)
+- [Plato&#39;s Key-a rotation and a global scale let an LLM use other&#39;s representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

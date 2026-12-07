@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Lapis Lazuli Found in Japan for First Time in Niigata](https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/)
-- [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/)
-- [Show HN: I built a native GTK4 PDF editor for Linux](https://github.com/word-sys/word-sys-pdf-editor)
-- [Running QCOW2 Images on Hyper-V Instead of QEMU/KVM on WSL2](https://blog.benyamin.xyz/2026/12/06/how-to-run-linux-cloud-image-qcow2-in-hyper-v-windows-with-cloud-init/)
-- [Latch Browser&lpar;Android&rpar;](https://github.com/Ali120B/latch-browser)
-- [TelePulse](https://github.com/aivideosuz46-creator/telepulse)
-- [Win-dev-doctor – Fast CLI and zero-dep MCP doctor for Windows dev environments](https://github.com/reillywalter/win-dev-doctor)
-- [FastCompose: Eliminating Compilation Cold Starts in Query Exec with Composition](https://al.radbox.org/doi/10.14778/3827998.3828011)
-- [Zero Trust Authorization for AI Agents &lpar;Apache Casbin Whitepaper&rpar;](https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/)
-- [Fun fact: HTML DOM addEventListener discards duplicates](https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/)
+- [Kindle Weather Dashboard](https://voidupdate.co.uk/kindle-weather.html)
+- [AI Detector in Clojure – Application for Clojurists Together Funding in 2027](https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure)
+- [Beamer, Dressman, Bodybag](https://europeanreviewofbooks.com/beamer-dressman-bodybag/)
+- [SHRINCS FPGA Implementation](https://git.nodelabs.ca/experimental/shrincs-fpga)
+- [No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+- [MH370: Search for missing jet resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo)
+- [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html)
+- [Show HN: Bayang – discardable agent runtime in the browser](https://bayang.adhikasp.id/)
+- [A2ui-Qt: Unofficial Qt Port of the A2UI SDKs](https://github.com/penk/a2ui-qt)
+- [MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](https://microsoft.github.io/MoGe-4D/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

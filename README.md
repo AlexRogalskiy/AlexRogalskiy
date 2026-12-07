@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [North London derby awaits and Newcastle v Sunderland buildup – matchday live](https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live)
-- [‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims](https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb)
-- [‘I Believe in a Thing Called Love paid for my house and two cars’: Justin Hawkins’ honest playlist](https://www.theguardian.com/music/2026/dec/06/justin-hawkins-honest-playlist-shakin-stevens)
-- [Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin](https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna)
-- [British businessman released after 18 years’ imprisonment in Dubai](https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib)
-- [Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça](https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league)
-- [‘It’s a money-making scheme’: campaigners welcome investigation into Birmingham supported housing](https://www.theguardian.com/uk-news/2026/dec/06/campaigners-welcome-investigation-birmingham-supported-exempt-accommodation)
-- [‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy](https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy)
-- [Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack](https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine)
-- [What really happened when Fury and Joshua sparred at a Finchley gym?](https://www.theguardian.com/sport/2026/dec/06/what-really-happened-when-fury-and-joshua-sparred-at-a-finchley-gym)
+- [Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live](https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates)
+- [Crisis-hit grid operator Neso issues new power supply alert across Great Britain](https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain)
+- [Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed](https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed)
+- [Bomb disposal team called after suspicious package sent to Oxfordshire barracks](https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks)
+- [The hill I will die on: There should be only one Christmas dinner in December | Anya Ryan](https://www.theguardian.com/commentisfree/2026/dec/07/hill-die-on-premature-christmas-dinner-roast-festive)
+- [The Siege of Paradise review – how Italy’s most spectacular natural landscape is being hollowed out by tourists](https://www.theguardian.com/film/2026/dec/07/the-siege-of-paradise-review-how-italys-most-spectacular-natural-landscape-is-being-hollowed-out-by-tourists)
+- [‘Unencumbered joy’: why The Incredibles is my feelgood movie](https://www.theguardian.com/film/2026/dec/07/the-incredibles-feelgood-movie)
+- [Spring-like warmth sweeps across central and eastern US](https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino)
+- [Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble](https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil)
+- [High Tide by Livia Franchini review – a 90s art-scene noir that pays tribute to literary titans](https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

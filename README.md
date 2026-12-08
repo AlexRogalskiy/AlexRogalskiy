@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live](https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates)
-- [Crisis-hit grid operator Neso issues new power supply alert across Great Britain](https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain)
-- [Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed](https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed)
-- [Bomb disposal team called after suspicious package sent to Oxfordshire barracks](https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks)
-- [The hill I will die on: There should be only one Christmas dinner in December | Anya Ryan](https://www.theguardian.com/commentisfree/2026/dec/07/hill-die-on-premature-christmas-dinner-roast-festive)
-- [The Siege of Paradise review – how Italy’s most spectacular natural landscape is being hollowed out by tourists](https://www.theguardian.com/film/2026/dec/07/the-siege-of-paradise-review-how-italys-most-spectacular-natural-landscape-is-being-hollowed-out-by-tourists)
-- [‘Unencumbered joy’: why The Incredibles is my feelgood movie](https://www.theguardian.com/film/2026/dec/07/the-incredibles-feelgood-movie)
-- [Spring-like warmth sweeps across central and eastern US](https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino)
-- [Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble](https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil)
-- [High Tide by Livia Franchini review – a 90s art-scene noir that pays tribute to literary titans](https://www.theguardian.com/books/2026/dec/07/high-tide-by-livia-franchini-review-a-90s-art-scene-noir-that-pays-tribute-to-literary-titans)
+- [FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live](https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates)
+- [AfD to lead Germany’s first far-right state government since second world war – Europe live](https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates)
+- [The unstoppable true crime wave is now permeating culture at large](https://www.theguardian.com/culture/2026/dec/08/the-closeup-newsletter-true-crime-podcasts-television-culture)
+- [Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live](https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates)
+- [Grid operator issues power supply alert in Great Britain for second day in a row](https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain)
+- [AI’s cryptography breakthroughs present a danger – and an opportunity | Bruce Schneier](https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security)
+- [‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20](https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20)
+- [‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat](https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark)
+- [AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’](https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice)
+- [KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’](https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s](https://www.doubleai.com/research/gb300-speed-on-b200-hardware)
-- [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
-- [Quantifying the Mathocalypse](https://defensesindepth.bio/quantifying-the-mathocalypse/)
-- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;](https://chetaslua.github.io/pelican-ride/)
-- [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
-- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
-- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
-- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
-- [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)
-- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
+- [QuestDB &lpar;YC S20&rpar; Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)
+- [Deep Research Agents to Try in 2027](https://extranous.com/blog/top-deep-research-ai-tools-2027/)
+- [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+- [Jeveration: A frozen vision-language model –&gt; 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
+- [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+- [Allstate CEO: widespread tech outage was &#39;necessary&#39; and done &#39;intentionally&#39;](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- [Finding a zero-day RCE in Zoom&#39;s custom video codec](https://mrbruh.com/zoom/)
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

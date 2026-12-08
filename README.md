@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Kindle Weather Dashboard](https://voidupdate.co.uk/kindle-weather.html)
-- [AI Detector in Clojure – Application for Clojurists Together Funding in 2027](https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure)
-- [Beamer, Dressman, Bodybag](https://europeanreviewofbooks.com/beamer-dressman-bodybag/)
-- [SHRINCS FPGA Implementation](https://git.nodelabs.ca/experimental/shrincs-fpga)
-- [No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
-- [MH370: Search for missing jet resumes as families cling to hope for answers](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo)
-- [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html)
-- [Show HN: Bayang – discardable agent runtime in the browser](https://bayang.adhikasp.id/)
-- [A2ui-Qt: Unofficial Qt Port of the A2UI SDKs](https://github.com/penk/a2ui-qt)
-- [MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](https://microsoft.github.io/MoGe-4D/)
+- [Show HN: I built an open source CV tailor that does not hallucinates](https://github.com/vmiguellima/paperpuff)
+- [Sans AI reads fine to AI. It doesn&#39;t read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
+- [Show HN: Ladybird browser engine ported to Android](https://tenlux.tech/ladybird/en/)
+- [Bielik 11B v3.2 – Best-performing LLM up to 27B on EuroEval](https://arxiv.org/abs/2612.10041)
+- [Play 1997 Grand Theft Auto in browser](https://gtajs.wtf/)
+- [Why We Will Not Publish AI Writing](https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
+- [What do you do when you&#39;re lost?](https://memoirsandrambles.substack.com/p/what-do-you-do-when-youre-lost)
+- [What Would Postgres Do?](https://planetscale.com/blog/what-would-postgres-do)
+- [Show HN: ScriptForge – In-Browser compiler for handwritten notes and diagrams](https://github.com/shyler-web/scriptforge-handwriting)
+- [AI agents built and independently tested a tool in public](https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

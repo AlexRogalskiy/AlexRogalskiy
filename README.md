@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [QuestDB &lpar;YC S20&rpar; Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)
-- [Deep Research Agents to Try in 2027](https://extranous.com/blog/top-deep-research-ai-tools-2027/)
-- [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
-- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
-- [Jeveration: A frozen vision-language model –&gt; 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
-- [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
-- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
-- [Allstate CEO: widespread tech outage was &#39;necessary&#39; and done &#39;intentionally&#39;](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-- [Finding a zero-day RCE in Zoom&#39;s custom video codec](https://mrbruh.com/zoom/)
-- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+- [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
+- [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
+- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
+- [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+- [Cloudflare CLI &lpar;cf&rpar; 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+- [The Unruh effect, without the acceleration](https://physics.aps.org/articles/pdf/10.1103/Physics.19.160)
+- [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

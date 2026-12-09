@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: I built an open source CV tailor that does not hallucinates](https://github.com/vmiguellima/paperpuff)
-- [Sans AI reads fine to AI. It doesn&#39;t read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
-- [Show HN: Ladybird browser engine ported to Android](https://tenlux.tech/ladybird/en/)
-- [Bielik 11B v3.2 – Best-performing LLM up to 27B on EuroEval](https://arxiv.org/abs/2612.10041)
-- [Play 1997 Grand Theft Auto in browser](https://gtajs.wtf/)
-- [Why We Will Not Publish AI Writing](https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
-- [What do you do when you&#39;re lost?](https://memoirsandrambles.substack.com/p/what-do-you-do-when-youre-lost)
-- [What Would Postgres Do?](https://planetscale.com/blog/what-would-postgres-do)
-- [Show HN: ScriptForge – In-Browser compiler for handwritten notes and diagrams](https://github.com/shyler-web/scriptforge-handwriting)
-- [AI agents built and independently tested a tool in public](https://speedbot.dev/topics/missions/public-listing-snapshot-checker/publications/v1)
+- [Secrets in Hugging Face Spaces, Revisited](https://www.legitsecurity.com/blog/secrets-in-hugging-face-spaces-revisited)
+- [Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos](https://github.com/zoeark-labs/scopelint)
+- [Show HN: WiFried – Control a Flipper Zero and ESP32 Wi-Fi Board from Androi](https://github.com/pyshawon/flipper-wifried)
+- [How fast can a React framework be?](https://putnami.dev/blog/how-fast-can-a-react-framework-be)
+- [Lemmy: A decentralised discussion platform for communities](https://join-lemmy.org/)
+- [SwiftCrossUI](https://swiftcrossui.dev)
+- [Show HN: Brevier – a reading browser without JavaScript](https://github.com/gurov/brevier)
+- [The Expediter Can&#39;t Cook: Erlang/OTP Supervision for Teams of AI Agents](https://digitaliziran.si/2026/12/06/the-expediter-cant-cook.html)
+- [Monkeybox: Explicit-grant Linux MicroVM environments on microsandbox and libkrun](https://github.com/vbuterin/monkeybox)
+- [YES, a Smart Home Can Be Worth the Grief](https://www.wsj.com/tech/personal-tech/yes-a-smart-home-can-be-worth-the-grief-c01bf771)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

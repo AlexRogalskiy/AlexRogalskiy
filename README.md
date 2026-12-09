@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live](https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates)
-- [AfD to lead Germany’s first far-right state government since second world war – Europe live](https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates)
-- [The unstoppable true crime wave is now permeating culture at large](https://www.theguardian.com/culture/2026/dec/08/the-closeup-newsletter-true-crime-podcasts-television-culture)
-- [Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live](https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates)
-- [Grid operator issues power supply alert in Great Britain for second day in a row](https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain)
-- [AI’s cryptography breakthroughs present a danger – and an opportunity | Bruce Schneier](https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security)
-- [‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20](https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20)
-- [‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat](https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark)
-- [AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’](https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice)
-- [KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’](https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m)
+- [Italy strikes deal with Nasa to build first homes for humans on the moon](https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal)
+- [UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid](https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid)
+- [VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China](https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china)
+- [JCB boss faces questioning by MPs over Russian war equipment claims](https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims)
+- [Burnham and Badenoch clash over BBC funding plan at PMQs  – UK politics live](https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates)
+- [Yunchan Lim review – piano superstar brings Marmite Mozart to London](https://www.theguardian.com/music/2026/dec/09/yunchan-lim-review-piano-superstar-brings-marmite-mozart-to-london)
+- [The trumpets shall sound – and you will never hear Messiah in the same way again](https://www.theguardian.com/music/2026/dec/09/handel-messiah-reimagined-quincy-jones-mozart-gospel)
+- [Girl who wrote to Trump from ICE detention center released with her mother](https://www.theguardian.com/us-news/2026/dec/09/ice-trump-release-new-orleans-girl)
+- [Tom Hunt’s recipe for zero-waste Christmas cupboard chutney | Waste not](https://www.theguardian.com/food/2026/dec/09/christmas-cupboard-chutney-zero-waste-cooking)
+- [‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush](https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

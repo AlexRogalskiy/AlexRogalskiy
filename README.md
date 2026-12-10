@@ -355,16 +355,16 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [AI agents are breaking the software pricing model; Microsoft is adjusting its meter](https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html)
+- [Creating career paths for IT pros who don’t want to be managers](https://www.computerworld.com/article/4251597/creating-career-paths-for-it-pros-who-dont-want-to-be-managers.html)
+- [HP rolls out new tools and services to manage AI](https://www.computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html)
+- [Apple v. Europe: Why privacy is the real fight](https://www.computerworld.com/article/4258572/apple-v-europe-why-privacy-is-the-real-fight.html)
 - [LawfulRAT turns your Mac into a hidden remote workstation](https://www.computerworld.com/article/4258478/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation-2.html)
 - [An excellent new Android clock app](https://www.computerworld.com/article/4257570/android-clock-app.html)
 - [Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats](https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html)
 - [Anthropic updates usage policy to ban breaking of cryptography](https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html)
 - [Canva launches Cora, its AI assistant ‘do-over’](https://www.computerworld.com/article/4258043/canva-rebuilds-ai-assistant-from-ground-up-to-address-quality-and-cost-concerns.html)
 - [Fleet 5 offers up AI-powered MDM configuration tools](https://www.computerworld.com/article/4258037/fleet-5-offers-up-ai-powered-mdm-configuration-tools.html)
-- [Are multi-day outages Microsoft’s new normal?](https://www.computerworld.com/article/4257764/are-multi-day-outages-microsofts-new-normal.html)
-- [Chrome, Edge, Firefox to drop support for older CA certificates](https://www.computerworld.com/article/4257663/google-is-discontinuing-support-for-older-certificates-in-chrome.html)
-- [Apple may already have an App Store for AI](https://www.computerworld.com/article/4257491/apple-may-already-have-an-app-store-for-ai.html)
-- [To run large AI models locally, look to the mini-desktop](https://www.computerworld.com/article/4251669/to-run-large-ai-models-locally-look-to-the-mini-desktop.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

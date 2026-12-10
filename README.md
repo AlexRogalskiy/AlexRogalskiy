@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Italy strikes deal with Nasa to build first homes for humans on the moon](https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal)
-- [UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid](https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid)
-- [VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China](https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china)
-- [JCB boss faces questioning by MPs over Russian war equipment claims](https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims)
-- [Burnham and Badenoch clash over BBC funding plan at PMQs  – UK politics live](https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates)
-- [Yunchan Lim review – piano superstar brings Marmite Mozart to London](https://www.theguardian.com/music/2026/dec/09/yunchan-lim-review-piano-superstar-brings-marmite-mozart-to-london)
-- [The trumpets shall sound – and you will never hear Messiah in the same way again](https://www.theguardian.com/music/2026/dec/09/handel-messiah-reimagined-quincy-jones-mozart-gospel)
-- [Girl who wrote to Trump from ICE detention center released with her mother](https://www.theguardian.com/us-news/2026/dec/09/ice-trump-release-new-orleans-girl)
-- [Tom Hunt’s recipe for zero-waste Christmas cupboard chutney | Waste not](https://www.theguardian.com/food/2026/dec/09/christmas-cupboard-chutney-zero-waste-cooking)
-- [‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush](https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega)
+- [World Chess Championship 2026 Game 13: Gukesh Dommaraju v Javokhir Sindarov – live updates](https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates)
+- [Three men charged as Scottish police investigate 18 cases of alleged drug-facilitated sexual assault](https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults)
+- [Burnham says BBC funding leaks ‘unfortunate’ but public reaction to them will influence final decision – UK politics live](https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives)
+- [Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates)
+- [Life expectancy in UK rises to highest on record, with bigger jump for girls](https://www.theguardian.com/society/2026/dec/10/life-expectancy-uk-highest-on-record)
+- [JP Morgan to build giant glass pyramid by Thames for London HQ](https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq)
+- [Eamonn Holmes, breakfast TV host, dies aged 67](https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies)
+- [Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference](https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference)
+- [Who is Vincent Bolloré, the billionaire who got slapped? | Explainer](https://www.theguardian.com/world/video/2026/dec/10/who-is-vincent-bollore-the-billionaire-who-got-slapped-explainer)
+- [Football Daily | Real Madrid ruthlessly ‘exploit Arsenal’s DNA’ after self-sabotage](https://www.theguardian.com/football/2026/dec/10/football-daily-email-real-madrid-arsenal)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

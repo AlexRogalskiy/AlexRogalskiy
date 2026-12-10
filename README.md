@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Secrets in Hugging Face Spaces, Revisited](https://www.legitsecurity.com/blog/secrets-in-hugging-face-spaces-revisited)
-- [Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos](https://github.com/zoeark-labs/scopelint)
-- [Show HN: WiFried – Control a Flipper Zero and ESP32 Wi-Fi Board from Androi](https://github.com/pyshawon/flipper-wifried)
-- [How fast can a React framework be?](https://putnami.dev/blog/how-fast-can-a-react-framework-be)
-- [Lemmy: A decentralised discussion platform for communities](https://join-lemmy.org/)
-- [SwiftCrossUI](https://swiftcrossui.dev)
-- [Show HN: Brevier – a reading browser without JavaScript](https://github.com/gurov/brevier)
-- [The Expediter Can&#39;t Cook: Erlang/OTP Supervision for Teams of AI Agents](https://digitaliziran.si/2026/12/06/the-expediter-cant-cook.html)
-- [Monkeybox: Explicit-grant Linux MicroVM environments on microsandbox and libkrun](https://github.com/vbuterin/monkeybox)
-- [YES, a Smart Home Can Be Worth the Grief](https://www.wsj.com/tech/personal-tech/yes-a-smart-home-can-be-worth-the-grief-c01bf771)
+- [Show HN: PgStack – Temporary Postgres access for AI coding agents](https://pgstack.io/?product=access)
+- [Visions of an A.I. Future from Peter Thiel, Dario Amodei, Dwarkesh Patel [video]](https://www.youtube.com/watch?v=gybAYcJi4fs)
+- [West Virginia Is Building America&#39;s Data-Center Dystopia](https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/)
+- [Ask HN: Security Nightmares have anyone else eyeing a barely online infra](https://news.ycombinator.com/item?id=50840100)
+- [Show HN: Go-DST-Kit Deterministic Simulation Testing for Ordinary Go](https://go-dst-kit.prince776.dev/)
+- [Show HN: EasyShell – One AI chat for all your Linux servers](https://github.com/easyshell-ai/easyshell)
+- [Find oddities, hidden gems, and worthwhile roadside stops along your next drive](https://makemydrivefun.com/)
+- [Has anyone tried thinking of the children? Part 1: Sports gambling](https://mleverything.substack.com/p/has-anyone-actually-tried-thinking)
+- [Scientists Investigate Meaning of Emoticons :&rpar; In Study with 100s of People](https://www.404media.co/emoticon-study-kaomojis/)
+- [Blue Owl Said to Shelve $25B Stack Data Centers Sale](https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

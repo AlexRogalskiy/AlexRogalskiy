@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
-- [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
-- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
-- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
-- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
-- [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
-- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
-- [Cloudflare CLI &lpar;cf&rpar; 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
-- [The Unruh effect, without the acceleration](https://physics.aps.org/articles/pdf/10.1103/Physics.19.160)
-- [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/)
+- [ShinyHunters&#39; FBI hack hit 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
+- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+- [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
+- [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+- [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+- [Cloudflare&#39;s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+- [Why Postgres synchronous replication doesn&#39;t have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
+- [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

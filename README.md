@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [World Chess Championship 2026 Game 13: Gukesh Dommaraju v Javokhir Sindarov – live updates](https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates)
-- [Three men charged as Scottish police investigate 18 cases of alleged drug-facilitated sexual assault](https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults)
-- [Burnham says BBC funding leaks ‘unfortunate’ but public reaction to them will influence final decision – UK politics live](https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives)
-- [Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live](https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates)
-- [Life expectancy in UK rises to highest on record, with bigger jump for girls](https://www.theguardian.com/society/2026/dec/10/life-expectancy-uk-highest-on-record)
-- [JP Morgan to build giant glass pyramid by Thames for London HQ](https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq)
-- [Eamonn Holmes, breakfast TV host, dies aged 67](https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies)
-- [Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference](https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference)
-- [Who is Vincent Bolloré, the billionaire who got slapped? | Explainer](https://www.theguardian.com/world/video/2026/dec/10/who-is-vincent-bollore-the-billionaire-who-got-slapped-explainer)
-- [Football Daily | Real Madrid ruthlessly ‘exploit Arsenal’s DNA’ after self-sabotage](https://www.theguardian.com/football/2026/dec/10/football-daily-email-real-madrid-arsenal)
+- [Women’s World Cup 2027 draw – live updates](https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates)
+- [Germany’s Christian Democrats vote to expel member for taking role under AfD state leader](https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader)
+- [Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates)
+- [A recipe for cookie confusion | Letters](https://www.theguardian.com/food/2026/dec/11/a-recipe-for-cookie-confusion)
+- [El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’](https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california)
+- [Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers](https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers)
+- [Dancing round the subject of a maypole | Brief letters](https://www.theguardian.com/music/commentisfree/2026/dec/11/dancing-round-the-subject-of-a-maypole)
+- [Burnham faces growing calls within Labour to delay BBC funding announcement](https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table)
+- [Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu)
+- [Can and cannot: how to banish botulism when preserving food](https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

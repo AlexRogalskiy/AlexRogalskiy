@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: PgStack – Temporary Postgres access for AI coding agents](https://pgstack.io/?product=access)
-- [Visions of an A.I. Future from Peter Thiel, Dario Amodei, Dwarkesh Patel [video]](https://www.youtube.com/watch?v=gybAYcJi4fs)
-- [West Virginia Is Building America&#39;s Data-Center Dystopia](https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/)
-- [Ask HN: Security Nightmares have anyone else eyeing a barely online infra](https://news.ycombinator.com/item?id=50840100)
-- [Show HN: Go-DST-Kit Deterministic Simulation Testing for Ordinary Go](https://go-dst-kit.prince776.dev/)
-- [Show HN: EasyShell – One AI chat for all your Linux servers](https://github.com/easyshell-ai/easyshell)
-- [Find oddities, hidden gems, and worthwhile roadside stops along your next drive](https://makemydrivefun.com/)
-- [Has anyone tried thinking of the children? Part 1: Sports gambling](https://mleverything.substack.com/p/has-anyone-actually-tried-thinking)
-- [Scientists Investigate Meaning of Emoticons :&rpar; In Study with 100s of People](https://www.404media.co/emoticon-study-kaomojis/)
-- [Blue Owl Said to Shelve $25B Stack Data Centers Sale](https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers)
+- [Microsoft veteran reminds devs that version control won&#39;t number their releases](https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691)
+- [L4 in Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
+- [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
+- [Show HN: [ccbuild] A C++ build system where your build scripts are C++](https://github.com/aniket-ray/ccbuild)
+- [Windows updates trigger false firewall alarms and garble Autodesk downloads](https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924)
+- [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
+- [US federal and state law, in Lean 4](https://github.com/lexifina/lean-us-law)
+- [The Shrimp Maximizer Problem](https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai)
+- [Reconstructing Anthropic&#39;s Research Agent System for the Riemann Hypothesis](https://github.com/kevins981/levent_agent_reconstruct)
+- [Anthropic co-founder Tom Brown to donate shares to children via Trump accounts](https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

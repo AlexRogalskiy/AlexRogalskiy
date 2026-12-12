@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections](https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html)
+- [Google unveils Gemini ‘mini’ agents for personal and team tasks](https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html)
 - [This retro Android launcher brings old-school simplicity to everyday focus](https://www.computerworld.com/article/4258683/retro-android-launcher.html)
 - [LibreOffice sets a record for downloads](https://www.computerworld.com/article/4259422/libreoffice-sets-a-record-for-downloads.html)
 - [One hack away: UK social media ban raises ID theft risk](https://www.computerworld.com/article/4259227/one-hack-away-uk-social-media-ban-raises-id-theft-risk.html)
@@ -363,8 +365,6 @@
 - [HP rolls out new tools and services to manage AI](https://www.computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html)
 - [Apple v. Europe: Why privacy is the real fight](https://www.computerworld.com/article/4258572/apple-v-europe-why-privacy-is-the-real-fight.html)
 - [LawfulRAT turns your Mac into a hidden remote workstation](https://www.computerworld.com/article/4258478/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation-2.html)
-- [An excellent new Android clock app](https://www.computerworld.com/article/4257570/android-clock-app.html)
-- [Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats](https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

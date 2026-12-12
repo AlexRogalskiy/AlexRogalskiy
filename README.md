@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Microsoft veteran reminds devs that version control won&#39;t number their releases](https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691)
-- [L4 in Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
-- [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
-- [Show HN: [ccbuild] A C++ build system where your build scripts are C++](https://github.com/aniket-ray/ccbuild)
-- [Windows updates trigger false firewall alarms and garble Autodesk downloads](https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924)
-- [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
-- [US federal and state law, in Lean 4](https://github.com/lexifina/lean-us-law)
-- [The Shrimp Maximizer Problem](https://www.thebulwark.com/p/the-shrimp-maximizer-problem-effective-altruism-ai)
-- [Reconstructing Anthropic&#39;s Research Agent System for the Riemann Hypothesis](https://github.com/kevins981/levent_agent_reconstruct)
-- [Anthropic co-founder Tom Brown to donate shares to children via Trump accounts](https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html)
+- [Claude and the Chamber of Secrets](https://ninotn.com/15-claude-and-the-chamber-of-secrets/)
+- [Self-serve Account Takeover Protection &lpar;2024&rpar;](https://ciamweekly.substack.com/p/self-serve-account-takeover-protection)
+- [William the Conqueror&#39;s thigh bone to be unearthed for his 1,000th birthday](https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday)
+- [&quot;Christmascene&quot;: A Christmas tree illuminated by quantum physics](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
+- [Economic growth in the United States has been surprisingly steady for 150 years](https://ourworldindata.org/data-insights/economic-growth-in-the-united-states-has-been-surprisingly-steady-for-150-years)
+- [An infinite-maze tarpit with a crypto miner inside](https://doc2now.com/)
+- [Changes to how personality disorders are diagnosed](https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder)
+- [Ace of Aces; a flip-book game that still wows players &lpar;even now with ...](https://boardgamegeek.com/blog/5568/blogpost/53057/ace-of-aces-a-flip-book-game-that-still-wows-playe)
+- [Gemini agent for business expands globally](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
+- [Unfinished sci-fi stories with GPT-3 &lpar;Pre-ChatGPT&rpar;](https://www.artfish.ai/p/unfinished-sci-fi-stories-with-gpt-3)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

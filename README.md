@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Women’s World Cup 2027 draw – live updates](https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates)
-- [Germany’s Christian Democrats vote to expel member for taking role under AfD state leader](https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader)
-- [Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live](https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates)
-- [A recipe for cookie confusion | Letters](https://www.theguardian.com/food/2026/dec/11/a-recipe-for-cookie-confusion)
-- [El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’](https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california)
-- [Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers](https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers)
-- [Dancing round the subject of a maypole | Brief letters](https://www.theguardian.com/music/commentisfree/2026/dec/11/dancing-round-the-subject-of-a-maypole)
-- [Burnham faces growing calls within Labour to delay BBC funding announcement](https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table)
-- [Gadi Eisenkot brings with him the rarest of Middle East commodities: hope | Jonathan Freedland](https://www.theguardian.com/commentisfree/2026/dec/11/gadi-eisenkot-rare-commodities-middle-east-hope-israel-benjamin-netanyahu)
-- [Can and cannot: how to banish botulism when preserving food](https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food)
+- [Manchester City v Chelsea: Premier League – live](https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates)
+- [Liverpool v Leeds, Ipswich v Newcastle, Fulham v Brentford, and more: football – live](https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates)
+- [Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman](https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england)
+- [Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live](https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates)
+- [Horse racing: Madara magic delivers December Gold Cup triumph – as it happened](https://www.theguardian.com/sport/live/2026/dec/12/horse-racing-cheltenhams-december-meeting-continues-but-doncaster-frozen-out-live)
+- [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting)
+- [Death Valley gleams as an ancient lake reappears after record rainfall](https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly)
+- [Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table](https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report)
+- [Manchester City may have avoided paying up to £58m tax, analysis suggests](https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests)
+- [Catalan separatist leader returns to Spain after nine years in exile](https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

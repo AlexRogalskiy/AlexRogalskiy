@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Where We Live, and Where We Don&#39;t](https://wherewelive.bogachev.fr/)
-- [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
-- [What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
-- [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
-- [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
-- [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
-- [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
-- [Show HN: Building a Peer to Peer &quot;Internet&quot;](https://github.com/plainprince/pwb)
-- [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
-- [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
+- [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+- [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
+- [Running Qwen 3.5 4B locally with Ollama and OpenCode](https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html)
+- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+- [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
+- [Apple&#39;s password reset is offline with error 503](https://iforgot.apple.com/)
+- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+- [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
+- [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

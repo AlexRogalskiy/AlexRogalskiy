@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Manchester City v Chelsea: Premier League – live](https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates)
-- [Liverpool v Leeds, Ipswich v Newcastle, Fulham v Brentford, and more: football – live](https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates)
-- [Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman](https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england)
-- [Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live](https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates)
-- [Horse racing: Madara magic delivers December Gold Cup triumph – as it happened](https://www.theguardian.com/sport/live/2026/dec/12/horse-racing-cheltenhams-december-meeting-continues-but-doncaster-frozen-out-live)
-- [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting)
-- [Death Valley gleams as an ancient lake reappears after record rainfall](https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly)
-- [Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table](https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report)
-- [Manchester City may have avoided paying up to £58m tax, analysis suggests](https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests)
-- [Catalan separatist leader returns to Spain after nine years in exile](https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile)
+- [Arsenal v Bournemouth: Premier League – live](https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live)
+- [Tyson Fury, the people’s champion, should listen to public opinion after Cardiff disappointment](https://www.theguardian.com/sport/2026/dec/13/tyson-fury-anthony-joshua-opinion-alex-reid-boxing)
+- [Bank of England expected to raise interest rates for second month in row](https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row)
+- [AI keeps stranding hikers in the wilderness: ‘Talk to a human’](https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers)
+- [Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson](https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson)
+- [‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars](https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese)
+- [Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode](https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo)
+- [Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates](https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates)
+- [WSL roundup: Manchester City falter again and Le Tissier scores at both ends](https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl)
+- [Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’](https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

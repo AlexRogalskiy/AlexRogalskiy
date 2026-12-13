@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Claude and the Chamber of Secrets](https://ninotn.com/15-claude-and-the-chamber-of-secrets/)
-- [Self-serve Account Takeover Protection &lpar;2024&rpar;](https://ciamweekly.substack.com/p/self-serve-account-takeover-protection)
-- [William the Conqueror&#39;s thigh bone to be unearthed for his 1,000th birthday](https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday)
-- [&quot;Christmascene&quot;: A Christmas tree illuminated by quantum physics](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
-- [Economic growth in the United States has been surprisingly steady for 150 years](https://ourworldindata.org/data-insights/economic-growth-in-the-united-states-has-been-surprisingly-steady-for-150-years)
-- [An infinite-maze tarpit with a crypto miner inside](https://doc2now.com/)
-- [Changes to how personality disorders are diagnosed](https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder)
-- [Ace of Aces; a flip-book game that still wows players &lpar;even now with ...](https://boardgamegeek.com/blog/5568/blogpost/53057/ace-of-aces-a-flip-book-game-that-still-wows-playe)
-- [Gemini agent for business expands globally](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
-- [Unfinished sci-fi stories with GPT-3 &lpar;Pre-ChatGPT&rpar;](https://www.artfish.ai/p/unfinished-sci-fi-stories-with-gpt-3)
+- [Show HN: I turned a 900-year-old Chinese architecture manual into a 3D builder](https://shi-yan.github.io/yingzaofashi/)
+- [Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/)
+- [Candy Cane Coding Caper: Advent Python Lessons for Kids](https://candy-cane.coding-caper.com/)
+- [Show HN: Slowth – blocking Reels inside iOS apps with ReplayKit and Core ML](https://github.com/skar404/slowth)
+- [Show HN: CoreCommerce – Lightweight pure PHP 8.1 e-commerce framework](https://github.com/coordinatescms-ai/corecommerce)
+- [Poor Man&#39;s Dynamic Derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations)
+- [Cheip OS, Linux-based with material-like UI for old phones and tablets](https://cheipstudio-cmyk.github.io/cheip-os/)
+- [What Senior IIoT Engineers Watch for in Architecture Reviews](https://iiotjob.com/blog/what-senior-iiot-engineers-watch-for-in-architecture-reviews-scalability-latency)
+- [DJOS: A Common Lisp Operating System on Bare Metal](http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html)
+- [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

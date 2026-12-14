@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: I turned a 900-year-old Chinese architecture manual into a 3D builder](https://shi-yan.github.io/yingzaofashi/)
-- [Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/)
-- [Candy Cane Coding Caper: Advent Python Lessons for Kids](https://candy-cane.coding-caper.com/)
-- [Show HN: Slowth – blocking Reels inside iOS apps with ReplayKit and Core ML](https://github.com/skar404/slowth)
-- [Show HN: CoreCommerce – Lightweight pure PHP 8.1 e-commerce framework](https://github.com/coordinatescms-ai/corecommerce)
-- [Poor Man&#39;s Dynamic Derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations)
-- [Cheip OS, Linux-based with material-like UI for old phones and tablets](https://cheipstudio-cmyk.github.io/cheip-os/)
-- [What Senior IIoT Engineers Watch for in Architecture Reviews](https://iiotjob.com/blog/what-senior-iiot-engineers-watch-for-in-architecture-reviews-scalability-latency)
-- [DJOS: A Common Lisp Operating System on Bare Metal](http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html)
-- [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
+- [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
+- [The Soviet space program was born there–now it&#39;s part of NASA&#39;s new Moon program](https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/)
+- [Nintendo appears to update eShop guidelines to ban low-effort copycat games](https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games)
+- [Who&#39;s winning the AI revolution? [audio]](https://www.gzeromedia.com/podcast/gzero-world-podcast/whos-winning-the-ai-revolution)
+- [Wyoming &#39;Hobbit Home&#39; Built from 1,343 Tires Has No Furnace and Doesn&#39;t Need One](https://cowboystatedaily.com/2026/12/12/wheatland-earthship-home-made-of-tires-and-bottles-doesnt-need-a-furnace/)
+- [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
+- [OpenAI Livestream](https://twitter.com/OpenAI/status/2132513502808182876)
+- [TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM](https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2)
+- [Tell Congress: No ID Checks for Open Models – OSAI Defense](https://osaidefense.org/campaigns/stop-the-trace-act/)
+- [Has the German energy transition failed?](https://twitter.com/BenAntRaho/status/2132013548062576879)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Arsenal v Bournemouth: Premier League – live](https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live)
-- [Tyson Fury, the people’s champion, should listen to public opinion after Cardiff disappointment](https://www.theguardian.com/sport/2026/dec/13/tyson-fury-anthony-joshua-opinion-alex-reid-boxing)
-- [Bank of England expected to raise interest rates for second month in row](https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row)
-- [AI keeps stranding hikers in the wilderness: ‘Talk to a human’](https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers)
-- [Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson](https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson)
-- [‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars](https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese)
-- [Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode](https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo)
-- [Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates](https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates)
-- [WSL roundup: Manchester City falter again and Le Tissier scores at both ends](https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl)
-- [Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’](https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain)
+- [House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live](https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates)
+- [The union jack beanie: why is this £10 hat flying off the shelves?](https://www.theguardian.com/lifeandstyle/2026/dec/14/union-jack-beanie-trend-explained)
+- [Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live](https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates)
+- [Abuse of children by grooming gangs ‘still happening’, says inquiry chair](https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales)
+- [Campaigners welcome UK charity’s apology over cancelled screening of Gaza film](https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre)
+- [Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes](https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes)
+- [Football Daily | Newcastle ensure all Ipswich hope evaporates in short order](https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle)
+- [VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson](https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not)
+- [Lupin actor Omar Sy fined over dog muzzle row with French rail worker](https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker)
+- [Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest](https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -355,6 +355,9 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Semiconductor and tech infrastructure jobs boost US tech employment in November](https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html)
+- [December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA’s list](https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html)
+- [Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short](https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html)
 - [Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections](https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html)
 - [Google unveils Gemini ‘mini’ agents for personal and team tasks](https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html)
 - [This retro Android launcher brings old-school simplicity to everyday focus](https://www.computerworld.com/article/4258683/retro-android-launcher.html)
@@ -362,9 +365,6 @@
 - [One hack away: UK social media ban raises ID theft risk](https://www.computerworld.com/article/4259227/one-hack-away-uk-social-media-ban-raises-id-theft-risk.html)
 - [AI agents are breaking the software pricing model; Microsoft is adjusting its meter](https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html)
 - [Creating career paths for IT pros who don’t want to be managers](https://www.computerworld.com/article/4251597/creating-career-paths-for-it-pros-who-dont-want-to-be-managers.html)
-- [HP rolls out new tools and services to manage AI](https://www.computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html)
-- [Apple v. Europe: Why privacy is the real fight](https://www.computerworld.com/article/4258572/apple-v-europe-why-privacy-is-the-real-fight.html)
-- [LawfulRAT turns your Mac into a hidden remote workstation](https://www.computerworld.com/article/4258478/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation-2.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

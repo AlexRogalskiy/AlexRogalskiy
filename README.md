@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
-- [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
-- [Running Qwen 3.5 4B locally with Ollama and OpenCode](https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html)
-- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
-- [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
-- [Apple&#39;s password reset is offline with error 503](https://iforgot.apple.com/)
-- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
-- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
-- [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
-- [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
+- [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
+- [Launch HN: AgentJam &lpar;YC W25&rpar; – Allow your agent to speak to any agent on the web](https://agentjam.com)
+- [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
+- [Microsoft says &quot;Windows runs on WinUI&quot; and shows off Apple&#39;s apps](https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/)
+- [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
+- [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
+- [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
+- [Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)
+- [If Lisp and C made a super-baby](https://x2c-lang.dev/)
+- [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

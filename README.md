@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live](https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates)
-- [The union jack beanie: why is this £10 hat flying off the shelves?](https://www.theguardian.com/lifeandstyle/2026/dec/14/union-jack-beanie-trend-explained)
-- [Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live](https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates)
-- [Abuse of children by grooming gangs ‘still happening’, says inquiry chair](https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales)
-- [Campaigners welcome UK charity’s apology over cancelled screening of Gaza film](https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre)
-- [Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes](https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes)
-- [Football Daily | Newcastle ensure all Ipswich hope evaporates in short order](https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle)
-- [VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson](https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not)
-- [Lupin actor Omar Sy fined over dog muzzle row with French rail worker](https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker)
-- [Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest](https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe)
+- [Manchester City v Bradford City: Carabao Cup quarter-final – live](https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live)
+- [New Israeli foreign minister promises to crack down on settler violence](https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame)
+- [Andy Burnham prepares to cut licence fee cost under proposals to secure BBC’s future](https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns)
+- [Minnesota prosecutors charge federal agent with murder of Alex Pretti](https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder)
+- [Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn](https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn)
+- [Golf, equestrian and hockey under threat for 2032 Brisbane Olympics – but futsal may get call](https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics)
+- [Trump scrambles to get G20 summit back on track after Lavrov controversy](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches)
+- [Tiny metal boxes, maggots in food: inside ‘torture’ at Alligator Alcatraz immigration jail](https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation)
+- [BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production](https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise)
+- [Joe Root insists ‘not many people give us a chance’ of beating South Africa](https://www.theguardian.com/sport/2026/dec/15/stephen-fleming-england-test-head-coach-south-africa-pakistan-super-league-ipl-auction-cricket)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

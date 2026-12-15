@@ -355,16 +355,16 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html)
+- [You say you have AI skills. How do you prove it?](https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html)
+- [Apple’s first ‘Made in the USA’ Mac minis ship next week](https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html)
+- [Cisco and Cloudflare’s exit from Belgium exposes the fragility of DNS dependencies](https://www.computerworld.com/article/4260738/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies-2.html)
+- [85% of enterprises now run Macs, and it’s going to go higher](https://www.computerworld.com/article/4260498/85-of-enterprises-now-run-macs-and-its-going-to-go-higher.html)
+- [In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026](https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html)
 - [Semiconductor and tech infrastructure jobs boost US tech employment in November](https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html)
 - [December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA’s list](https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html)
 - [Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short](https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html)
 - [Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections](https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html)
-- [Google unveils Gemini ‘mini’ agents for personal and team tasks](https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html)
-- [This retro Android launcher brings old-school simplicity to everyday focus](https://www.computerworld.com/article/4258683/retro-android-launcher.html)
-- [LibreOffice sets a record for downloads](https://www.computerworld.com/article/4259422/libreoffice-sets-a-record-for-downloads.html)
-- [One hack away: UK social media ban raises ID theft risk](https://www.computerworld.com/article/4259227/one-hack-away-uk-social-media-ban-raises-id-theft-risk.html)
-- [AI agents are breaking the software pricing model; Microsoft is adjusting its meter](https://www.computerworld.com/article/4259212/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter-2.html)
-- [Creating career paths for IT pros who don’t want to be managers](https://www.computerworld.com/article/4251597/creating-career-paths-for-it-pros-who-dont-want-to-be-managers.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

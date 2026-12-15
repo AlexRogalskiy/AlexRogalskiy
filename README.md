@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Why birth rates are falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
-- [Launch HN: AgentJam &lpar;YC W25&rpar; – Allow your agent to speak to any agent on the web](https://agentjam.com)
-- [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/)
-- [Microsoft says &quot;Windows runs on WinUI&quot; and shows off Apple&#39;s apps](https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/)
-- [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay)
-- [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
-- [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)
-- [Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)
-- [If Lisp and C made a super-baby](https://x2c-lang.dev/)
-- [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing)
+- [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
+- [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)
+- [Pwned Rewind](https://rewind.haveibeenpwned.com/)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+- [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
+- [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+- [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+- [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
+- [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

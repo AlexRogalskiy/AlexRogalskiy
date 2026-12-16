@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Android 17 Upgrade Report Card: And then there were three](https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html)
+- [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html)
 - [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html)
 - [You say you have AI skills. How do you prove it?](https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html)
 - [Apple’s first ‘Made in the USA’ Mac minis ship next week](https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html)
@@ -363,8 +365,6 @@
 - [In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026](https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html)
 - [Semiconductor and tech infrastructure jobs boost US tech employment in November](https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html)
 - [December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA’s list](https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html)
-- [Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short](https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html)
-- [Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections](https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

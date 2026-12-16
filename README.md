@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Ratatouille Made with Astra 6.3](https://github.com/UdulaAbeykoon/gusteaus)
-- [The U.S. Has the Chips but China Controls the Robots](https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html)
-- [Defenders Are Loud and Attackers Are Quiet](https://mdelcaro.substack.com/p/defenders-are-loud-and-attackers)
-- [Disjoint-Additive Functions](http://bitmath.blogspot.com/2026/12/disjoint-additive-functions.html)
-- [How Bad Can Cat Fights Get?](https://www.21cats.org/how-bad-can-cat-fights-get/)
-- [Apple permanently locked my wife&#39;s account without explanation](https://www.reddit.com/r/DataHoarder/comments/1ylezej/apple_permanently_locked_my_wifes_account_without/)
-- [Railway 24/7 red-teams our own platform with Lockpick](https://blog.railway.com/p/total-redteam-security)
-- [MacKenzie Scott donates $1B to Feeding America, her largest disclosed gift](https://www.seattletimes.com/business/mackenzie-scott-gifts-1-billion-to-feeding-americas-hunger-relief-network/)
-- [Halo on the Nintendo 64](https://github.com/JackTulli/halo-64)
-- [Accuracy Is the Ante: What the Forecasting Accuracy Race Leaves Behind](https://www.hinsley.ai/blog/accuracy-is-the-ante)
+- [Show HN: Heedwise – push only the changes that matter into your agent&#39;s context](https://github.com/Gilad-Shai/heedwise)
+- [Show HN: Shardc – Distributed Rust builds, shared cache, ~90 MB local –/target](https://github.com/cetra-ai/shardc)
+- [Show HN: Ferrilint – audit RPM/ELF hardening in pure Rust, no C libraries](https://github.com/SimoesCTT/ferrilint)
+- [Show HN: An AI agent for iOS developers who struggle with app marketing](https://appstorestatistics.com/aso-tools/aso-ai-agent)
+- [Robots will rule the battlefield, says Ukraine&#39;s former defense minister](https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/)
+- [What if HTML didn&#39;t start with documents, but with pixels?](https://wellawaretech.com/blog/html-new-beginnings/)
+- [Stolen Nvidia chips worth $200M recovered from trailers in California](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868)
+- [Sakana Code](https://github.com/SakanaAI/SakanaCode)
+- [Why Capitalism Is Unfit for an AI World](https://abundonomy.org/)
+- [I Replicated OpenAI&#39;s Skydive in 6 Hours – Free Open-Source AI Mac Agent](https://news.ycombinator.com/item?id=50918944)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

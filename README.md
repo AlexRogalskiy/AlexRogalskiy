@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns](https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html)
+- [Apple’s AI pause is a reality check for ambient surveillance](https://www.computerworld.com/article/4261826/apples-ai-pause-is-a-reality-check-for-ambient-surveillance.html)
 - [Android 17 Upgrade Report Card: And then there were three](https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html)
 - [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html)
 - [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html)
@@ -363,8 +365,6 @@
 - [Cisco and Cloudflare’s exit from Belgium exposes the fragility of DNS dependencies](https://www.computerworld.com/article/4260738/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies-2.html)
 - [85% of enterprises now run Macs, and it’s going to go higher](https://www.computerworld.com/article/4260498/85-of-enterprises-now-run-macs-and-its-going-to-go-higher.html)
 - [In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026](https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html)
-- [Semiconductor and tech infrastructure jobs boost US tech employment in November](https://www.computerworld.com/article/4260397/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november.html)
-- [December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA’s list](https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

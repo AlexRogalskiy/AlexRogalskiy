@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: Heedwise – push only the changes that matter into your agent&#39;s context](https://github.com/Gilad-Shai/heedwise)
-- [Show HN: Shardc – Distributed Rust builds, shared cache, ~90 MB local –/target](https://github.com/cetra-ai/shardc)
-- [Show HN: Ferrilint – audit RPM/ELF hardening in pure Rust, no C libraries](https://github.com/SimoesCTT/ferrilint)
-- [Show HN: An AI agent for iOS developers who struggle with app marketing](https://appstorestatistics.com/aso-tools/aso-ai-agent)
-- [Robots will rule the battlefield, says Ukraine&#39;s former defense minister](https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/)
-- [What if HTML didn&#39;t start with documents, but with pixels?](https://wellawaretech.com/blog/html-new-beginnings/)
-- [Stolen Nvidia chips worth $200M recovered from trailers in California](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868)
-- [Sakana Code](https://github.com/SakanaAI/SakanaCode)
-- [Why Capitalism Is Unfit for an AI World](https://abundonomy.org/)
-- [I Replicated OpenAI&#39;s Skydive in 6 Hours – Free Open-Source AI Mac Agent](https://news.ycombinator.com/item?id=50918944)
+- [I linted 1,901 public Claude Code repos for over-broad permissions](https://tobiaszander.de/agent-gates/public-repos/)
+- [Decentralized serving of +1T model on consumer hardware](https://pluralis.ai/blog/decentralized-serving-of-1t-models/)
+- [Anna&#39;s Archive Shuts Down Following Apparent Enforcement Action](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/)
+- [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
+- [Show HN: Kycle, a free and open-source window switcher for macOS](https://kycle.app/)
+- [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
+- [Nex – Open-source alternative to Rex](https://huacnlee.github.io/nex/)
+- [Internet Friends](https://m.xkcd.com/3338/)
+- [Perplexity Guardian 1 Decider for cybersecurity](https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity)
+- [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

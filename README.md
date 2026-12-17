@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Nandy says BBC headquarters will move out of London as she sets out full details of mandatory £150 BBC licence fee – UK politics live](https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news)
-- [How to turn the dregs of a tahini jar into brilliant cookies – recipe | Waste not](https://www.theguardian.com/food/2026/dec/16/turn-dregs-of-tahini-jar-into-banana-honey-brownies-recipe-waste-not)
-- [God’s rainmakers: the Christian tech bros who believe they can reindustrialise America](https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub)
-- [Tommy Robinson avoids jail after harassing journalists – live updates](https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates)
-- [Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too – US politics live](https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates)
-- [Mud and mistletoe: Christmas in the trenches – archive, 1916](https://www.theguardian.com/world/2026/dec/16/first-world-war-christmas-trenches-1916)
-- [Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn](https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn)
-- [Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium](https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park)
-- [West Ham co-owner David Sullivan faces new sexual misconduct claims](https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims)
-- [Anger after French far-right party says it will attend tribute to Holocaust survivor](https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka)
+- [UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live](https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates)
+- [Australia v New Zealand: second men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates)
+- [South Africa v England: first men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates)
+- [Russian attack on Ukrainian museum destroys three priceless 18th-century warships](https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships)
+- [Brilliant light, seafood platters and mimosas: why I love Marseille in winter](https://www.theguardian.com/travel/2026/dec/17/why-i-love-marseille-in-winter-france-city-break)
+- [The man who took a walk through every American state – in pictures](https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures)
+- [Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament](https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament)
+- [Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event](https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event)
+- [Burnham to cap prices on long-distance train fares under 10-year plan](https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan)
+- [TV tonight: Emily Maitlis hosts an explosive Jeffrey Epstein documentary](https://www.theguardian.com/tv-and-radio/2026/dec/17/tv-tonight-emily-maitlis-hosts-an-explosive-jeffrey-epstein-documentary)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Reflections on xkcd&#39;s “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
-- [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
-- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#39;MD5&#39;](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
-- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
-- [Show HN: I&#39;m 80 and built a wisdom playground with AI](https://wisdomtable.ai/)
-- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
-- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+- [The Hacker News community in your city](https://meet.hn)
+- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+- [Formally Verifying Signal&#39;s Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
+- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+- [Sprites &lpar;YC W22&rpar; is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

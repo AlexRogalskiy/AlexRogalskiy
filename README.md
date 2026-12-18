@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [I linted 1,901 public Claude Code repos for over-broad permissions](https://tobiaszander.de/agent-gates/public-repos/)
-- [Decentralized serving of +1T model on consumer hardware](https://pluralis.ai/blog/decentralized-serving-of-1t-models/)
-- [Anna&#39;s Archive Shuts Down Following Apparent Enforcement Action](https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/)
-- [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
-- [Show HN: Kycle, a free and open-source window switcher for macOS](https://kycle.app/)
-- [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
-- [Nex – Open-source alternative to Rex](https://huacnlee.github.io/nex/)
-- [Internet Friends](https://m.xkcd.com/3338/)
-- [Perplexity Guardian 1 Decider for cybersecurity](https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity)
-- [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
+- [Show HN: I have made a Mac app to manage and sync Homebrew across many Macs](https://casklane.app/demo)
+- [VoltQuote – Free browser-based CCTV storage, PoE budget and quote calculator](https://voltquote.axiom-studio.workers.dev)
+- [RustJX: Rust framework for server-rendered React and deploy a single executable](https://github.com/RustJX/rustjx)
+- [Microsoft: Users may need to reinstall Windows to fix update failures](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
+- [Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg](https://github.com/miqdadbadjuber/luna)
+- [Show HN: Zone2Pad adjusts walking pad speed for zone 2, runs in browser](https://github.com/lukstei/zone2pad)
+- [Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls](https://github.com/statechangelabs/neon-brass)
+- [AI Complexity Creep](https://blog.fortrabbit.com/ai-complexity-creep)
+- [Pgvector in Production: What Nobody Tells You](https://xahidex.com/blog/pgvector-in-production)
+- [Tragedy of a social media moderator in Spain and her family&#39;s fight for justice](https://www.bbc.com/news/articles/cjdx13drg319o)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

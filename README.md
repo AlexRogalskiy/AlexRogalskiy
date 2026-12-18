@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Classic Outlook gets a new lease on life as Microsoft delays its retirement](https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html)
+- [Why I’m not ready to write an obituary for Apple’s Vision Pro](https://www.computerworld.com/article/4262454/why-im-not-ready-to-write-an-obituary-for-apples-vision-pro.html)
 - [ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns](https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html)
 - [Apple’s AI pause is a reality check for ambient surveillance](https://www.computerworld.com/article/4261826/apples-ai-pause-is-a-reality-check-for-ambient-surveillance.html)
 - [Android 17 Upgrade Report Card: And then there were three](https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html)
@@ -363,8 +365,6 @@
 - [You say you have AI skills. How do you prove it?](https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html)
 - [Apple’s first ‘Made in the USA’ Mac minis ship next week](https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html)
 - [Cisco and Cloudflare’s exit from Belgium exposes the fragility of DNS dependencies](https://www.computerworld.com/article/4260738/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies-2.html)
-- [85% of enterprises now run Macs, and it’s going to go higher](https://www.computerworld.com/article/4260498/85-of-enterprises-now-run-macs-and-its-going-to-go-higher.html)
-- [In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026](https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

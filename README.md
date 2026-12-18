@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live](https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates)
-- [Australia v New Zealand: second men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates)
-- [South Africa v England: first men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates)
-- [Russian attack on Ukrainian museum destroys three priceless 18th-century warships](https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships)
-- [Brilliant light, seafood platters and mimosas: why I love Marseille in winter](https://www.theguardian.com/travel/2026/dec/17/why-i-love-marseille-in-winter-france-city-break)
-- [The man who took a walk through every American state – in pictures](https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures)
-- [Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament](https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament)
-- [Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event](https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event)
-- [Burnham to cap prices on long-distance train fares under 10-year plan](https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan)
-- [TV tonight: Emily Maitlis hosts an explosive Jeffrey Epstein documentary](https://www.theguardian.com/tv-and-radio/2026/dec/17/tv-tonight-emily-maitlis-hosts-an-explosive-jeffrey-epstein-documentary)
+- [Australia v New Zealand: second men’s Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates)
+- [Britain hit by more than 100 cyber-attacks a week, watchdog says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week)
+- [Food insecurity is a serious and existential threat – but our governments are failing us](https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us)
+- [The Christmas I broke the rules: we went to a hotel for lunch – and it was stuffed with English eccentrics](https://www.theguardian.com/lifeandstyle/2026/dec/18/the-christmas-i-broke-the-rules-we-went-to-a-hotel-for-lunch-and-it-was-stuffed-with-english-eccentrics)
+- [The White North Has Thy Bones by Dorian Ravenscroft review – this gothic novel is a delight](https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight)
+- [‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026](https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026)
+- [How hype culture came for the humble hairbrush](https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol)
+- [Harry Potter and the Philosopher’s Stone to Emily in Paris: the seven best shows to stream this week](https://www.theguardian.com/tv-and-radio/2026/dec/18/the-seven-best-shows-to-stream-this-week-harry-potter-emily-in-paris)
+- [Homes for sale in England and Scotland near festive shopping – in pictures](https://www.theguardian.com/money/gallery/2026/dec/18/homes-for-sale-festive-shopping-england-scotland-in-pictures)
+- [South Africa v England: first men’s cricket Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: I have made a Mac app to manage and sync Homebrew across many Macs](https://casklane.app/demo)
-- [VoltQuote – Free browser-based CCTV storage, PoE budget and quote calculator](https://voltquote.axiom-studio.workers.dev)
-- [RustJX: Rust framework for server-rendered React and deploy a single executable](https://github.com/RustJX/rustjx)
-- [Microsoft: Users may need to reinstall Windows to fix update failures](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
-- [Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg](https://github.com/miqdadbadjuber/luna)
-- [Show HN: Zone2Pad adjusts walking pad speed for zone 2, runs in browser](https://github.com/lukstei/zone2pad)
-- [Show HN: Neon Brass – an open-source RTS where LLMs play through tool calls](https://github.com/statechangelabs/neon-brass)
-- [AI Complexity Creep](https://blog.fortrabbit.com/ai-complexity-creep)
-- [Pgvector in Production: What Nobody Tells You](https://xahidex.com/blog/pgvector-in-production)
-- [Tragedy of a social media moderator in Spain and her family&#39;s fight for justice](https://www.bbc.com/news/articles/cjdx13drg319o)
+- [US soldier found guilty of wire fraud in $400,000 bet on Maduro&#39;s ouster](https://www.bbc.com/news/articles/cwkgrrjdgek1o)
+- [A swarm of daily horrors: This AI wristband listened to my private conversations](https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks)
+- [Bun 1.5 &lpar;AOT compilation for JavaScript&rpar;](https://bun.com/blog/bun-v1.5)
+- [Email writing in the age of AI: my paradox](https://news.ycombinator.com/item?id=50962378)
+- [Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs](https://cdxengine.com/fold_en)
+- [A Typology of Monarchy, Part I: Kingship](https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/)
+- [The emerging computer architecture of intelligence](https://www.perplexity.ai/hub/blog/intelligence-architecture)
+- [Show HN: Waxos](https://serprex.github.io/waxos/)
+- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
+- [One hard-coded secret in the Govee Home app signed everyone&#39;s session](https://github.com/xn0tsa/make-yourself-at-home)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
-- [The Hacker News community in your city](https://meet.hn)
-- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
-- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
-- [Formally Verifying Signal&#39;s Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
-- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
-- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
-- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
-- [Sprites &lpar;YC W22&rpar; is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
+- [The internet didn&#39;t get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
+- [42% of websites that accepted &quot;Reject all&quot; still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)
+- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+- [Pomona College, once a great academic institution, is now run by zombies](https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/)
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [Muse Video 2](https://dev.meta.ai/models/muse-video)
+- [Three bugs in Anthropic&#39;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Australia v New Zealand: second men’s Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates)
-- [Britain hit by more than 100 cyber-attacks a week, watchdog says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week)
-- [Food insecurity is a serious and existential threat – but our governments are failing us](https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us)
-- [The Christmas I broke the rules: we went to a hotel for lunch – and it was stuffed with English eccentrics](https://www.theguardian.com/lifeandstyle/2026/dec/18/the-christmas-i-broke-the-rules-we-went-to-a-hotel-for-lunch-and-it-was-stuffed-with-english-eccentrics)
-- [The White North Has Thy Bones by Dorian Ravenscroft review – this gothic novel is a delight](https://www.theguardian.com/books/2026/dec/18/the-white-north-has-thy-bones-by-dorian-ravenscroft-review-this-gothic-novel-is-a-delight)
-- [‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026](https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026)
-- [How hype culture came for the humble hairbrush](https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol)
-- [Harry Potter and the Philosopher’s Stone to Emily in Paris: the seven best shows to stream this week](https://www.theguardian.com/tv-and-radio/2026/dec/18/the-seven-best-shows-to-stream-this-week-harry-potter-emily-in-paris)
-- [Homes for sale in England and Scotland near festive shopping – in pictures](https://www.theguardian.com/money/gallery/2026/dec/18/homes-for-sale-festive-shopping-england-scotland-in-pictures)
-- [South Africa v England: first men’s cricket Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates)
+- [Australia v New Zealand: second men’s Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates)
+- [End of the line for extortionate fares? Passengers react to Burnham’s rail plans](https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction)
+- [Our 26 favourite travel discoveries of 2026](https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026)
+- [The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture](https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture)
+- [What links Pretoria, Juba and Seoul? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/19/what-links-pretoria-juba-and-seoul-the-saturday-quiz)
+- [Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers](https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers)
+- [‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis](https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis)
+- [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
+- [South Africa v England: first men’s cricket Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates)
+- [TV tonight: can Michael Sheen pull off his big theatre project?](https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

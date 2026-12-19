@@ -355,6 +355,7 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Inside Gmail’s awkward new AI Inbox — and how to put it to work](https://www.computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html)
 - [Classic Outlook gets a new lease on life as Microsoft delays its retirement](https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html)
 - [Why I’m not ready to write an obituary for Apple’s Vision Pro](https://www.computerworld.com/article/4262454/why-im-not-ready-to-write-an-obituary-for-apples-vision-pro.html)
 - [ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns](https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html)
@@ -364,7 +365,6 @@
 - [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html)
 - [You say you have AI skills. How do you prove it?](https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html)
 - [Apple’s first ‘Made in the USA’ Mac minis ship next week](https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html)
-- [Cisco and Cloudflare’s exit from Belgium exposes the fragility of DNS dependencies](https://www.computerworld.com/article/4260738/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies-2.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

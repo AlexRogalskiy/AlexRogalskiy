@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Australia v New Zealand: second men’s Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates)
-- [End of the line for extortionate fares? Passengers react to Burnham’s rail plans](https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction)
-- [Our 26 favourite travel discoveries of 2026](https://www.theguardian.com/travel/2026/dec/19/best-travel-discoveries-2026)
-- [The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture](https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture)
-- [What links Pretoria, Juba and Seoul? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/19/what-links-pretoria-juba-and-seoul-the-saturday-quiz)
-- [Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers](https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers)
-- [‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis](https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis)
-- [Landslide kills 21 in Peru as El Niño causes havoc in Latin America](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
-- [South Africa v England: first men’s cricket Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates)
-- [TV tonight: can Michael Sheen pull off his big theatre project?](https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project)
+- [Australia v New Zealand: second men’s cricket Test, day four – live](https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates)
+- [Die Hard v The Muppet Christmas Carol | Culture Swap](https://www.theguardian.com/culture/video/2026/dec/19/die-hard-v-the-muppet-christmas-carol-culture-swap)
+- [‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies](https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies)
+- [‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams](https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams)
+- [Sellafield nuclear waste dump cleanup cost jumps £40bn in a year](https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year)
+- [Counter-terror arrests in UK six times higher than all EU states combined last year](https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action)
+- [Christmas is a time when loneliness and loss are magnified. But I find solace in the quiet of the Welsh valleys | Kiran Sidhu](https://www.theguardian.com/commentisfree/2026/dec/20/christmas-loneliness-loss-solace-welsh-valleys)
+- [The Christmas I broke the rules: I felt sad to have no roast dinner – until I tasted the Chinese hotpot](https://www.theguardian.com/food/2026/dec/20/the-christmas-i-broke-the-rules-i-felt-sad-to-have-no-roast-dinner-until-i-tasted-the-chinese-hotpot)
+- [TV tonight: Mary Bennet returns in a lovely Pride and Prejudice spin-off](https://www.theguardian.com/tv-and-radio/2026/dec/20/tv-tonight-mary-bennet-returns-in-a-lovely-pride-and-prejudice-spin-off)
+- [‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia](https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

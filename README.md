@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [US soldier found guilty of wire fraud in $400,000 bet on Maduro&#39;s ouster](https://www.bbc.com/news/articles/cwkgrrjdgek1o)
-- [A swarm of daily horrors: This AI wristband listened to my private conversations](https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks)
-- [Bun 1.5 &lpar;AOT compilation for JavaScript&rpar;](https://bun.com/blog/bun-v1.5)
-- [Email writing in the age of AI: my paradox](https://news.ycombinator.com/item?id=50962378)
-- [Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs](https://cdxengine.com/fold_en)
-- [A Typology of Monarchy, Part I: Kingship](https://acoup.blog/2026/12/18/collections-a-typology-of-monarchy-part-i-kings-and-tyrants/)
-- [The emerging computer architecture of intelligence](https://www.perplexity.ai/hub/blog/intelligence-architecture)
-- [Show HN: Waxos](https://serprex.github.io/waxos/)
-- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
-- [One hard-coded secret in the Govee Home app signed everyone&#39;s session](https://github.com/xn0tsa/make-yourself-at-home)
+- [GPT Image 2.6 GIF Tutorial](https://genpix.app/blog/gpt-image-2-6-gif-tutorial)
+- [Assert](https://assert.dev/)
+- [Foodmap.lol – 15,977 dishes across 213 countries in a browser neural engine](https://foodmap.lol/)
+- [Show HN: A physics-based mini me you can throw around my website](https://mapuchu.com/)
+- [European Parliament ditches Google for French search firm over privacy concerns](https://www.politico.eu/article/european-parliament-ditches-google-for-french-search-engine/)
+- [Show HN: I built a tool to few LinkedIn profiles annonymously](https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer)
+- [How will you decide to take Universal Basic Income or not?](https://news.ycombinator.com/item?id=50974221)
+- [Show HN: Torus Puzzle](https://pj-corridor.net/side-six/torus.html?type=Colors)
+- [About St Helena, in the South Atlantic Ocean](https://sainthelenaisland.info/index.htm)
+- [Quanta: Interactive platform for exploring quantum physics, math and science](https://quanta.moonlabs.one/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

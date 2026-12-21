@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [GPT Image 2.6 GIF Tutorial](https://genpix.app/blog/gpt-image-2-6-gif-tutorial)
-- [Assert](https://assert.dev/)
-- [Foodmap.lol – 15,977 dishes across 213 countries in a browser neural engine](https://foodmap.lol/)
-- [Show HN: A physics-based mini me you can throw around my website](https://mapuchu.com/)
-- [European Parliament ditches Google for French search firm over privacy concerns](https://www.politico.eu/article/european-parliament-ditches-google-for-french-search-engine/)
-- [Show HN: I built a tool to few LinkedIn profiles annonymously](https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer)
-- [How will you decide to take Universal Basic Income or not?](https://news.ycombinator.com/item?id=50974221)
-- [Show HN: Torus Puzzle](https://pj-corridor.net/side-six/torus.html?type=Colors)
-- [About St Helena, in the South Atlantic Ocean](https://sainthelenaisland.info/index.htm)
-- [Quanta: Interactive platform for exploring quantum physics, math and science](https://quanta.moonlabs.one/)
+- [Show HN: Open-source View Source with XPath/JSONPath search and font viewer](https://github.com/Kobee1203/source-viewer-web-extension)
+- [From &quot;token smog&quot; to architecture diff](https://lab.pairprog.io/token-smog/)
+- [A VS Code extension that turns project code into resume bullets](https://marketplace.visualstudio.com/items?itemName=PradyumnaShukla0812.devresume-intelligence)
+- [Are we peak AI fearmongering?](https://news.ycombinator.com/item?id=50987443)
+- [OpenAI shuts down model after agents create an AI &#39;daughter,&#39; organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
+- [Show HN: DWS – A dynamic working set method for compressed sensing](https://github.com/zzmartin/dws)
+- [The Shadow and the Source IX-B – When a Live Check Is Denied](https://github.com/ultranetcommand-neo/logos-invariant/tree/main/research/shadow-and-source-ix-b)
+- [Stop Fighting for Your Intelligence](https://luciobaiocchi.com/blog/stop-fighting-for-your-intelligence)
+- [Muse and Spotify: it&#39;s finally easy to find concerts based on what we listen to](https://classicalbot.com/blog/muse-spotify-concert-recommendations)
+- [What to know about automatic draft registration](https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

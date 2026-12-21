@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Australia v New Zealand: second men’s cricket Test, day four – live](https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates)
-- [Die Hard v The Muppet Christmas Carol | Culture Swap](https://www.theguardian.com/culture/video/2026/dec/19/die-hard-v-the-muppet-christmas-carol-culture-swap)
-- [‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies](https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies)
-- [‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams](https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams)
-- [Sellafield nuclear waste dump cleanup cost jumps £40bn in a year](https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year)
-- [Counter-terror arrests in UK six times higher than all EU states combined last year](https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action)
-- [Christmas is a time when loneliness and loss are magnified. But I find solace in the quiet of the Welsh valleys | Kiran Sidhu](https://www.theguardian.com/commentisfree/2026/dec/20/christmas-loneliness-loss-solace-welsh-valleys)
-- [The Christmas I broke the rules: I felt sad to have no roast dinner – until I tasted the Chinese hotpot](https://www.theguardian.com/food/2026/dec/20/the-christmas-i-broke-the-rules-i-felt-sad-to-have-no-roast-dinner-until-i-tasted-the-chinese-hotpot)
-- [TV tonight: Mary Bennet returns in a lovely Pride and Prejudice spin-off](https://www.theguardian.com/tv-and-radio/2026/dec/20/tv-tonight-mary-bennet-returns-in-a-lovely-pride-and-prejudice-spin-off)
-- [‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia](https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia)
+- [New Zealand beat Australia by 77 runs in thriller: second men’s Test, day five – live](https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates)
+- [Two Saudi diplomats accused of rape reportedly flee UK](https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations)
+- [The 100 best male footballers in the world 2026 – Nos 100-71](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
+- [News agency photographers of 2026](https://www.theguardian.com/artanddesign/2026/dec/21/news-agency-photographers-of-2026)
+- [Sick of Home Alone and Mariah Carey? Guardian writers share their alternative Christmas favourites](https://www.theguardian.com/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins)
+- [Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa](https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea)
+- [Museum realises pre-Raphaelite ‘copy’ is an original Rossetti masterpiece](https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece)
+- [Markets shrug off US export control legislation on chip sales to China – business live](https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates)
+- [All stars: ISL swimming returns with a spectacular splash – in pictures](https://www.theguardian.com/sport/gallery/2026/dec/21/all-stars-isl-swimming-returns-with-a-spectacular-splash-in-pictures)
+- [Can you solve it? A right box of crackers](https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -355,6 +355,9 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding](https://www.computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html)
+- [Lessons for IT from the Nvidia scandal](https://www.computerworld.com/article/4262120/lessons-for-it-from-the-nvidia-scandal.html)
+- [Apple’s rivals are rushing agents in before Siri gets smarter](https://www.computerworld.com/article/4263751/apples-rivals-are-rushing-agents-in-before-siri-gets-smarter.html)
 - [Inside Gmail’s awkward new AI Inbox — and how to put it to work](https://www.computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html)
 - [Classic Outlook gets a new lease on life as Microsoft delays its retirement](https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html)
 - [Why I’m not ready to write an obituary for Apple’s Vision Pro](https://www.computerworld.com/article/4262454/why-im-not-ready-to-write-an-obituary-for-apples-vision-pro.html)
@@ -362,9 +365,6 @@
 - [Apple’s AI pause is a reality check for ambient surveillance](https://www.computerworld.com/article/4261826/apples-ai-pause-is-a-reality-check-for-ambient-surveillance.html)
 - [Android 17 Upgrade Report Card: And then there were three](https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html)
 - [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html)
-- [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html)
-- [You say you have AI skills. How do you prove it?](https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html)
-- [Apple’s first ‘Made in the USA’ Mac minis ship next week](https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

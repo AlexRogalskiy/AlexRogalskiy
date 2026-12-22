@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [New Zealand beat Australia by 77 runs in thriller: second men’s Test, day five – live](https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates)
-- [Two Saudi diplomats accused of rape reportedly flee UK](https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations)
-- [The 100 best male footballers in the world 2026 – Nos 100-71](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
-- [News agency photographers of 2026](https://www.theguardian.com/artanddesign/2026/dec/21/news-agency-photographers-of-2026)
-- [Sick of Home Alone and Mariah Carey? Guardian writers share their alternative Christmas favourites](https://www.theguardian.com/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins)
-- [Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa](https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea)
-- [Museum realises pre-Raphaelite ‘copy’ is an original Rossetti masterpiece](https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece)
-- [Markets shrug off US export control legislation on chip sales to China – business live](https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates)
-- [All stars: ISL swimming returns with a spectacular splash – in pictures](https://www.theguardian.com/sport/gallery/2026/dec/21/all-stars-isl-swimming-returns-with-a-spectacular-splash-in-pictures)
-- [Can you solve it? A right box of crackers](https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers)
+- [Guardian readers raise more than £400,000 for charity appeal](https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters)
+- [The 100 best male footballers in the world 2026 – Nos 100-41](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
+- [How did the Christmas No 1 race end up dominated by edgelords – and Amazon?](https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon)
+- [Deal to unify Libya after 15 years of east-west division falters over incendiary report](https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report)
+- [British billpayers: how are you preparing for January’s jump in the energy price cap?](https://www.theguardian.com/money/2026/dec/22/great-britain-january-ofgem-jump-in-energy-bills)
+- [Children may have been given access to underage gambling for Christmas](https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet)
+- [The intense FA camps turning young ‘hobby referees’ into future professionals](https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league)
+- [Andy Burnham pledged to stop this grotesque water-industry abuse. That was a total washout, wasn’t it? | Feargal Sharkey](https://www.theguardian.com/commentisfree/2026/dec/22/water-industry-abuse-andy-burnham-10-year-plan-rivers-drinking-water-bills)
+- [All of a flutter: the new Swan Lake leaping from Bordeaux to Yorkshire – in pictures](https://www.theguardian.com/stage/gallery/2026/dec/22/rachel-beaujean-swan-lake-opera-bordeaux-northern-ballet-in-pictures)
+- [‘We know the Russian threats’: how plans for a military drone factory divided an English village](https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

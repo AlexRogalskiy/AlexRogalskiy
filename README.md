@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: Open-source View Source with XPath/JSONPath search and font viewer](https://github.com/Kobee1203/source-viewer-web-extension)
-- [From &quot;token smog&quot; to architecture diff](https://lab.pairprog.io/token-smog/)
-- [A VS Code extension that turns project code into resume bullets](https://marketplace.visualstudio.com/items?itemName=PradyumnaShukla0812.devresume-intelligence)
-- [Are we peak AI fearmongering?](https://news.ycombinator.com/item?id=50987443)
-- [OpenAI shuts down model after agents create an AI &#39;daughter,&#39; organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
-- [Show HN: DWS – A dynamic working set method for compressed sensing](https://github.com/zzmartin/dws)
-- [The Shadow and the Source IX-B – When a Live Check Is Denied](https://github.com/ultranetcommand-neo/logos-invariant/tree/main/research/shadow-and-source-ix-b)
-- [Stop Fighting for Your Intelligence](https://luciobaiocchi.com/blog/stop-fighting-for-your-intelligence)
-- [Muse and Spotify: it&#39;s finally easy to find concerts based on what we listen to](https://classicalbot.com/blog/muse-spotify-concert-recommendations)
-- [What to know about automatic draft registration](https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/)
+- [Execution in the Kingdom of Agents – Bryan Cantrill](https://www.youtube.com/watch?v=rsmju4w0nPw)
+- [Shamshi AI I&#39;m a girl, an AI assistant](https://shamshiai.netlify.app)
+- [Slate Auto starts production of its low-cost analog EV pickup truck](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/)
+- [UK&#39;s HMRC tax agency didn&#39;t announce hack of 8.5M people&#39;s details](https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo)
+- [Pelican on a bike: Opus 4.5 &lpar;SotA 2 years ago&rpar; vs. Opus 5.6 &lpar;now&rpar;](https://twitter.com/alexalbert__/status/2135100921264971953)
+- [Open Weight Model Primer](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+- [Halo on Dreamcast: The Master Chief Arrives on Sega&#39;s Final Console](https://www.sega-dreamcast-info.com/en/post/halo-dreamcast-evolved-hombrew-prototype)
+- [Show HN: I measure your true real-time concurrency and compute calibration](https://console.scaledynamics.com/playground)
+- [Linux 7.5 Makes It 8~21% Faster Listing Big Directories](https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory)
+- [When you prefer 72 to infinity](https://unsung.aresluna.org/when-you-prefer-72-to-infinity/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

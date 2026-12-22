@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [7,500 GitHub repos adopted MITNC in 48 hours](https://mitncpulse.dev/)
-- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
-- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
-- [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
-- [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
-- [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
-- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
-- [Anthropic&#39;s developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
-- [Undocumented credits Easter egg in Windows NT 4.0&#39;s AVI driver &lpar;mciavi32.dll&rpar;](https://news.ycombinator.com/item?id=50983558)
-- [Japan&#39;s smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
+- [I&#39;m canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
+- [Claude won&#39;t finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
+- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
+- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

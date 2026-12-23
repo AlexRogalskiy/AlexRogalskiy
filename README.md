@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
-- [I&#39;m canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
-- [Claude won&#39;t finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-- [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
-- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
-- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
-- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
-- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+- [Microsoft&#39;s 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
+- [Baldur&#39;s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
+- [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
+- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
+- [Andreessen Horowitz has invested in &#39;nudify&#39; apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
+- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

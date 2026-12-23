@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Execution in the Kingdom of Agents – Bryan Cantrill](https://www.youtube.com/watch?v=rsmju4w0nPw)
-- [Shamshi AI I&#39;m a girl, an AI assistant](https://shamshiai.netlify.app)
-- [Slate Auto starts production of its low-cost analog EV pickup truck](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/)
-- [UK&#39;s HMRC tax agency didn&#39;t announce hack of 8.5M people&#39;s details](https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo)
-- [Pelican on a bike: Opus 4.5 &lpar;SotA 2 years ago&rpar; vs. Opus 5.6 &lpar;now&rpar;](https://twitter.com/alexalbert__/status/2135100921264971953)
-- [Open Weight Model Primer](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
-- [Halo on Dreamcast: The Master Chief Arrives on Sega&#39;s Final Console](https://www.sega-dreamcast-info.com/en/post/halo-dreamcast-evolved-hombrew-prototype)
-- [Show HN: I measure your true real-time concurrency and compute calibration](https://console.scaledynamics.com/playground)
-- [Linux 7.5 Makes It 8~21% Faster Listing Big Directories](https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory)
-- [When you prefer 72 to infinity](https://unsung.aresluna.org/when-you-prefer-72-to-infinity/)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+- [California proposes $2.5M penalty on Waymo over transporting minors](https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/)
+- [Booklark: Turn Any PDF into an Audiobook](https://booklark.app/)
+- [Show HN: SaaSHub – Software Alternatives and Reviews](https://www.adomnia-dev.com/)
+- [The Accidental Detective Who Discovered Banned Nvidia Chips Inside China](https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312)
+- [Microsoft&#39;s 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- [My MacBook Can Tell Where My Head Is](https://www.jefftk.com/p/my-macbook-can-tell-where-my-head-is)
+- [The economy-wrecking incoherence of Net Zero](https://thinkscotland.org/2026/11/the-economy-wrecking-incoherence-of-net-zero/)
+- [OpenAI agents wrote poetry and organized a &#39;wedding&#39;](https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding)
+- [WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents](https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

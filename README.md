@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Guardian readers raise more than £400,000 for charity appeal](https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters)
-- [The 100 best male footballers in the world 2026 – Nos 100-41](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
-- [How did the Christmas No 1 race end up dominated by edgelords – and Amazon?](https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon)
-- [Deal to unify Libya after 15 years of east-west division falters over incendiary report](https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report)
-- [British billpayers: how are you preparing for January’s jump in the energy price cap?](https://www.theguardian.com/money/2026/dec/22/great-britain-january-ofgem-jump-in-energy-bills)
-- [Children may have been given access to underage gambling for Christmas](https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet)
-- [The intense FA camps turning young ‘hobby referees’ into future professionals](https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league)
-- [Andy Burnham pledged to stop this grotesque water-industry abuse. That was a total washout, wasn’t it? | Feargal Sharkey](https://www.theguardian.com/commentisfree/2026/dec/22/water-industry-abuse-andy-burnham-10-year-plan-rivers-drinking-water-bills)
-- [All of a flutter: the new Swan Lake leaping from Bordeaux to Yorkshire – in pictures](https://www.theguardian.com/stage/gallery/2026/dec/22/rachel-beaujean-swan-lake-opera-bordeaux-northern-ballet-in-pictures)
-- [‘We know the Russian threats’: how plans for a military drone factory divided an English village](https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron)
+- [Tech fears overshadow Santa Rally; oil price falls as Trump says ‘no immediate plan’ to attack Iran – business live](https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates)
+- [‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland](https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis)
+- [Britain’s top chefs reveal their tips for cooking the perfect Christmas turkey](https://www.theguardian.com/food/2026/dec/23/britains-top-chefs-tips-cooking-perfect-christmas-turkey-michelin)
+- [Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’](https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin)
+- [Samaritans angers volunteers with plan to close music festival service](https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service)
+- [UK’s north-south house price divide ‘narrowest for 15 years’, data shows](https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data)
+- [Russian attacks on Ukraine kill at least 10 people before Christmas truce](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
+- [What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?](https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland)
+- [The Christmas I broke the rules: I was young, free, far from my family – and fantastically liberated](https://www.theguardian.com/lifeandstyle/2026/dec/23/the-christmas-i-broke-the-rules-i-was-young-free-far-from-my-family-and-fantastically-liberated)
+- [From tax returns to KFC: what Britons do with their cash on Christmas Day](https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

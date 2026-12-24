@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html)
+- [Apple won the enterprise argument. Now the work begins](https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html)
 - [Your AI coding agent’s next skill could be a malware delivery system](https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html)
 - [Apple’s Christmas miracle: Essential security updates for everyone](https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html)
 - [Decision models: The AI model family that doesn’t overthink](https://www.computerworld.com/article/4264402/decision-models-the-ai-model-family-that-doesnt-overthink.html)
@@ -363,8 +365,6 @@
 - [OpenAI launches invite-only Voyager program to build custom AI with enterprises](https://www.computerworld.com/article/4264281/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises-2.html)
 - [OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding](https://www.computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html)
 - [Lessons for IT from the Nvidia scandal](https://www.computerworld.com/article/4262120/lessons-for-it-from-the-nvidia-scandal.html)
-- [Apple’s rivals are rushing agents in before Siri gets smarter](https://www.computerworld.com/article/4263751/apples-rivals-are-rushing-agents-in-before-siri-gets-smarter.html)
-- [Inside Gmail’s awkward new AI Inbox — and how to put it to work](https://www.computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

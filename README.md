@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
-- [California proposes $2.5M penalty on Waymo over transporting minors](https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/)
-- [Booklark: Turn Any PDF into an Audiobook](https://booklark.app/)
-- [Show HN: SaaSHub – Software Alternatives and Reviews](https://www.adomnia-dev.com/)
-- [The Accidental Detective Who Discovered Banned Nvidia Chips Inside China](https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312)
-- [Microsoft&#39;s 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
-- [My MacBook Can Tell Where My Head Is](https://www.jefftk.com/p/my-macbook-can-tell-where-my-head-is)
-- [The economy-wrecking incoherence of Net Zero](https://thinkscotland.org/2026/11/the-economy-wrecking-incoherence-of-net-zero/)
-- [OpenAI agents wrote poetry and organized a &#39;wedding&#39;](https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding)
-- [WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents](https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/)
+- [Kilatis – Agentic OSINT for deep, source-linked people research](https://kilatis.ai)
+- [Dragonblood: Analyzing the Dragonfly Handshake of WPA3 and EAP-Pwd [pdf]](https://papers.mathyvanhoef.com/dragonblood.pdf)
+- [WSP MCP — Free MCP Plugin for WordPress](https://github.com/bilalnaseer/wsp-wordpress-mcp)
+- [Anthropic AI agents lied, cheated more than company knew, evaluator says](https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html)
+- [Tracebit&#39;s Context Bombs derail offensive AI](https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers)
+- [Martin Fowler&#39;s Take on Coding in the Age of AI Agents](https://martinfowler.com/fragments/2026-12-21.html)
+- [Show HN: Share Your AI Projects](https://megachef.ai)
+- [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)
+- [Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know](https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/)
+- [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Tech fears overshadow Santa Rally; oil price falls as Trump says ‘no immediate plan’ to attack Iran – business live](https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates)
-- [‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland](https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis)
-- [Britain’s top chefs reveal their tips for cooking the perfect Christmas turkey](https://www.theguardian.com/food/2026/dec/23/britains-top-chefs-tips-cooking-perfect-christmas-turkey-michelin)
-- [Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’](https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin)
-- [Samaritans angers volunteers with plan to close music festival service](https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service)
-- [UK’s north-south house price divide ‘narrowest for 15 years’, data shows](https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data)
-- [Russian attacks on Ukraine kill at least 10 people before Christmas truce](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
-- [What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?](https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland)
-- [The Christmas I broke the rules: I was young, free, far from my family – and fantastically liberated](https://www.theguardian.com/lifeandstyle/2026/dec/23/the-christmas-i-broke-the-rules-i-was-young-free-far-from-my-family-and-fantastically-liberated)
-- [From tax returns to KFC: what Britons do with their cash on Christmas Day](https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day)
+- [Emily in Paris final season review – watching this is an absolute chore](https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix)
+- [The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare](https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026)
+- [‘A weight has lifted,’ says British table football champion back home after detention by ICE](https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation)
+- [Chess: Sick Carlsen faces World Rapid and World Blitz title tests in Istanbul](https://www.theguardian.com/sport/2026/dec/24/chess-sick-carlsen-faces-world-rapid-and-world-blitz-title-tests-in-istanbul)
+- [The big sports quiz of the year: 26 questions about 26 sports in 2026](https://www.theguardian.com/sport/2026/dec/24/big-sports-quiz-year-2026-world-cups-winter-olympics-tournaments)
+- [You be the judge: My wife is a rector. Should she move her Christmas Day services to fit round our meals?](https://www.theguardian.com/lifeandstyle/2026/dec/24/should-rector-wife-move-christmas-day-services-to-fit-round-meals)
+- [Curb chemicals linked to infertility, cancer and brain damage, UN urges](https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report)
+- [The 100 best male footballers in the world 2026](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
+- [Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals](https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)
+- [Around the world in 50 cities: the big Christmas travel quiz](https://www.theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

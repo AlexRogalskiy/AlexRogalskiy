@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Microsoft&#39;s 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
-- [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
-- [Baldur&#39;s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
-- [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
-- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
-- [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
-- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
-- [Happy Birthday, London Underground](https://plus.maths.org/happy-birthday-london-underground)
-- [Andreessen Horowitz has invested in &#39;nudify&#39; apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03)
-- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+- [OneText &lpar;YC W23&rpar; Is Hiring an Engineering Leader &lpar;Remote or SF Bay Area&rpar;](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus)
+- [Ono-Sendai Model 7](https://runbeyondreality.com/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

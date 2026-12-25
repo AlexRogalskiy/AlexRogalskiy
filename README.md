@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Emily in Paris final season review – watching this is an absolute chore](https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix)
-- [The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare](https://www.theguardian.com/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026)
-- [‘A weight has lifted,’ says British table football champion back home after detention by ICE](https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation)
-- [Chess: Sick Carlsen faces World Rapid and World Blitz title tests in Istanbul](https://www.theguardian.com/sport/2026/dec/24/chess-sick-carlsen-faces-world-rapid-and-world-blitz-title-tests-in-istanbul)
-- [The big sports quiz of the year: 26 questions about 26 sports in 2026](https://www.theguardian.com/sport/2026/dec/24/big-sports-quiz-year-2026-world-cups-winter-olympics-tournaments)
-- [You be the judge: My wife is a rector. Should she move her Christmas Day services to fit round our meals?](https://www.theguardian.com/lifeandstyle/2026/dec/24/should-rector-wife-move-christmas-day-services-to-fit-round-meals)
-- [Curb chemicals linked to infertility, cancer and brain damage, UN urges](https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report)
-- [The 100 best male footballers in the world 2026](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
-- [Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals](https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse)
-- [Around the world in 50 cities: the big Christmas travel quiz](https://www.theguardian.com/travel/2026/dec/24/christmas-travel-quiz-world-cities)
+- [Aaron Ramsey is Bristol City’s top target after impressive start to managerial career](https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford)
+- [Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback](https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback)
+- [‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far](https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far)
+- [Could an exit tax end Italy’s position as a haven for the super-rich?](https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni)
+- [Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups](https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos)
+- [HMRC was owed £27bn in overdue tax this autumn amid economic squeeze](https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye)
+- [How to Begin by Edmund de Waal review – what does it take to become an artist?](https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist)
+- [The Sheffield Carols at Christmas – in pictures](https://www.theguardian.com/lifeandstyle/gallery/2026/dec/25/the-sheffield-carols-at-christmas-in-pictures)
+- [2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings](https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai)
+- [The Christmas I broke the rules: I had Covid and spent the day alone, with a vegan cheeseboard](https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

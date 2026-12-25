@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [It’s time for Microsoft to live up to its data center promises](https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html)
+- [20 awesome Android app discoveries from 2026](https://www.computerworld.com/article/3618955/android-apps-2026.html)
 - [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html)
 - [Apple won the enterprise argument. Now the work begins](https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html)
 - [Your AI coding agent’s next skill could be a malware delivery system](https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html)
@@ -363,8 +365,6 @@
 - [Anthropic’s Claude 5.6 models may quietly switch to older versions](https://www.computerworld.com/article/4264391/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions.html)
 - [8 Android tips you shouldn’t miss from 2026](https://www.computerworld.com/article/1711923/android-tips-2026.html)
 - [OpenAI launches invite-only Voyager program to build custom AI with enterprises](https://www.computerworld.com/article/4264281/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises-2.html)
-- [OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding](https://www.computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html)
-- [Lessons for IT from the Nvidia scandal](https://www.computerworld.com/article/4262120/lessons-for-it-from-the-nvidia-scandal.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

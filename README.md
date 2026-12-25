@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Kilatis – Agentic OSINT for deep, source-linked people research](https://kilatis.ai)
-- [Dragonblood: Analyzing the Dragonfly Handshake of WPA3 and EAP-Pwd [pdf]](https://papers.mathyvanhoef.com/dragonblood.pdf)
-- [WSP MCP — Free MCP Plugin for WordPress](https://github.com/bilalnaseer/wsp-wordpress-mcp)
-- [Anthropic AI agents lied, cheated more than company knew, evaluator says](https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html)
-- [Tracebit&#39;s Context Bombs derail offensive AI](https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers)
-- [Martin Fowler&#39;s Take on Coding in the Age of AI Agents](https://martinfowler.com/fragments/2026-12-21.html)
-- [Show HN: Share Your AI Projects](https://megachef.ai)
-- [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)
-- [Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know](https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/)
-- [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
+- [Humanoid Robots Take a Step Back from Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)
+- [Ask HN: Folks who post on Show HN, how do you handle spam?](https://news.ycombinator.com/item?id=51047388)
+- [An Interactive Review of Oklab](https://raphlinus.github.io/color/2021/01/18/oklab-critique.html)
+- [Rankium – Website analytics beyond Google and traditional search](https://rankium.io/#walkthrough)
+- [National ID numbers may have leaked in hack of Japan gov&#39;t online portal](https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c)
+- [Show HN: BaZi chart engine, solar terms to the minute, 1901–2099](https://bazipattern.com)
+- [Why flags do not represent languages](https://www.flagsarenotlanguages.com/blog/why-flags-do-not-represent-language/)
+- [Killer instinct 1 for the N64 out now](https://www.youtube.com/watch?v=lOngadd3QzY)
+- [Show HN: Ravens - Start a task in one AI, pick it up in another](https://ravens.run/)
+- [Meta employees knew AI answers might &#39;drive traffic away from publishers&#39;](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

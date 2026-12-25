@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
-- [OneText &lpar;YC W23&rpar; Is Hiring an Engineering Leader &lpar;Remote or SF Bay Area&rpar;](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
-- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
-- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
-- [Neon vs. Opus: we measured what benchmarks can&#39;t tell you](https://devin.ai/blog/neon-vs-opus)
-- [Ono-Sendai Model 7](https://runbeyondreality.com/)
+- [CollectWise &lpar;YC F24&rpar; Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
+- [Evenlab, a new color space](https://meetevenlab.vercel.app/)
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
+- [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
+- [Broadcom WPS RCE Exploit to the Askey RTF3505VW &lpar;Movistar&rpar;](https://github.com/Ionavel/WPSplinter-askey)
+- [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
+- [What&#39;s New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+- [Meta&#39;s legal exposure for spammy ads isn&#39;t going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

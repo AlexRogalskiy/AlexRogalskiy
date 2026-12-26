@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [CollectWise &lpar;YC F24&rpar; Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
-- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
-- [Evenlab, a new color space](https://meetevenlab.vercel.app/)
-- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
-- [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
-- [Broadcom WPS RCE Exploit to the Askey RTF3505VW &lpar;Movistar&rpar;](https://github.com/Ionavel/WPSplinter-askey)
-- [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
-- [What&#39;s New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
-- [Meta&#39;s legal exposure for spammy ads isn&#39;t going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
+- [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
+- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+- [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
+- [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
+- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
+- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+- [Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

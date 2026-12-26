@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Humanoid Robots Take a Step Back from Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)
-- [Ask HN: Folks who post on Show HN, how do you handle spam?](https://news.ycombinator.com/item?id=51047388)
-- [An Interactive Review of Oklab](https://raphlinus.github.io/color/2021/01/18/oklab-critique.html)
-- [Rankium – Website analytics beyond Google and traditional search](https://rankium.io/#walkthrough)
-- [National ID numbers may have leaked in hack of Japan gov&#39;t online portal](https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c)
-- [Show HN: BaZi chart engine, solar terms to the minute, 1901–2099](https://bazipattern.com)
-- [Why flags do not represent languages](https://www.flagsarenotlanguages.com/blog/why-flags-do-not-represent-language/)
-- [Killer instinct 1 for the N64 out now](https://www.youtube.com/watch?v=lOngadd3QzY)
-- [Show HN: Ravens - Start a task in one AI, pick it up in another](https://ravens.run/)
-- [Meta employees knew AI answers might &#39;drive traffic away from publishers&#39;](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
+- [Alba – a genetically modified &quot;glowing&quot; rabbit](https://en.wikipedia.org/wiki/Alba_(rabbit))
+- [FreeBSD 15.2-Release Announcement](https://www.freebsd.org/releases/15.2R/announce/)
+- [DDEKit and DDE for Linux – Compile and Run Linux Drivers on Non-Linux OS&#39;s](https://os.inf.tu-dresden.de/ddekit/)
+- [Can you tell human code from AI code?](https://news.ycombinator.com/item?id=51058579)
+- [What field of studywould best position you for the future what would it be?](https://news.ycombinator.com/item?id=51058573)
+- [Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
+- [Who pays US tariffs? New evidence from import transactions](https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm)
+- [Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight](https://github.com/sim-museum/serious-games-week)
+- [Show HN: Macwho privacy focused Mac address vendor lookup](https://github.com/parvez/macwho)
+- [OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4&#39;s EXT4 / F2FS / Btrfs / XFS](https://www.phoronix.com/review/bcachefs-openzfs-2026)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

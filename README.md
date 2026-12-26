@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Aaron Ramsey is Bristol City’s top target after impressive start to managerial career](https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford)
-- [Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback](https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback)
-- [‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far](https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far)
-- [Could an exit tax end Italy’s position as a haven for the super-rich?](https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni)
-- [Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups](https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos)
-- [HMRC was owed £27bn in overdue tax this autumn amid economic squeeze](https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye)
-- [How to Begin by Edmund de Waal review – what does it take to become an artist?](https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist)
-- [The Sheffield Carols at Christmas – in pictures](https://www.theguardian.com/lifeandstyle/gallery/2026/dec/25/the-sheffield-carols-at-christmas-in-pictures)
-- [2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings](https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai)
-- [The Christmas I broke the rules: I had Covid and spent the day alone, with a vegan cheeseboard](https://www.theguardian.com/food/2026/dec/25/the-christmas-i-broke-the-rules-i-had-covid-and-spent-the-day-alone-with-a-vegan-cheeseboard)
+- [South Africa v England: second men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live)
+- [Boxing Day buildup to Premier League, Championship and more – matchday live](https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live)
+- [Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)
+- [‘Sweeping views across rugged fells and a shimmering lake’: readers’ favourite UK winter walks](https://www.theguardian.com/travel/2026/dec/26/readers-best-uk-winter-walks-travel)
+- [How old is Santa and who invented Christmas crackers? The kids’ quiz](https://www.theguardian.com/lifeandstyle/2026/dec/26/how-old-is-santa-and-who-invented-christmas-crackers-the-kids-quiz)
+- [What links Joan Jett and Diana, Princess of Wales? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/26/what-links-joan-jett-and-diana-princess-of-wales-the-saturday-quiz)
+- [I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar](https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians)
+- [Tim Dowling’s 2026 in numbers: books read &lpar;and forgotten&rpar;, sons still at home, things I didn’t fix …](https://www.theguardian.com/lifeandstyle/2026/dec/26/tim-dowling-2026-in-numbers)
+- [The best dream homes for sale in England, Scotland and Wales  – in pictures](https://www.theguardian.com/money/gallery/2026/dec/26/best-dream-homes-for-sale-england-scotland-wales)
+- [Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed](https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

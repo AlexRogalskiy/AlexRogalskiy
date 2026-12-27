@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [South Africa v England: second men’s cricket Test, day one – live](https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live)
-- [Boxing Day buildup to Premier League, Championship and more – matchday live](https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live)
-- [Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence](https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military)
-- [‘Sweeping views across rugged fells and a shimmering lake’: readers’ favourite UK winter walks](https://www.theguardian.com/travel/2026/dec/26/readers-best-uk-winter-walks-travel)
-- [How old is Santa and who invented Christmas crackers? The kids’ quiz](https://www.theguardian.com/lifeandstyle/2026/dec/26/how-old-is-santa-and-who-invented-christmas-crackers-the-kids-quiz)
-- [What links Joan Jett and Diana, Princess of Wales? The Saturday quiz](https://www.theguardian.com/lifeandstyle/2026/dec/26/what-links-joan-jett-and-diana-princess-of-wales-the-saturday-quiz)
-- [I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar](https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians)
-- [Tim Dowling’s 2026 in numbers: books read &lpar;and forgotten&rpar;, sons still at home, things I didn’t fix …](https://www.theguardian.com/lifeandstyle/2026/dec/26/tim-dowling-2026-in-numbers)
-- [The best dream homes for sale in England, Scotland and Wales  – in pictures](https://www.theguardian.com/money/gallery/2026/dec/26/best-dream-homes-for-sale-england-scotland-wales)
-- [Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed](https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed)
+- [South Africa v England: second Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live)
+- [Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live](https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live)
+- [Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor](https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales)
+- [Australia v New Zealand: third men’s Test, day two – as it happened](https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates)
+- [Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns](https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor)
+- [Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap](https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap)
+- [UK police chiefs call for powers to seize licences of drug-drivers at the roadside](https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside)
+- [Pig farrowing crates to be phased out in EU after outcry over animals in cages](https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages)
+- [Drug-driving has a high price – but rollout of roadside tests offers hope](https://www.theguardian.com/uk-news/2026/dec/27/uphill-battle-against-drug-driving-britain-police-operation-limit)
+- [The best year: Taskmaster, Peep Show, David Cameron piggate? It’s no contest – 2015 was the funniest year of all | Sara Pascoe](https://www.theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

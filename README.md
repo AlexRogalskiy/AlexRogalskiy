@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Alba – a genetically modified &quot;glowing&quot; rabbit](https://en.wikipedia.org/wiki/Alba_(rabbit))
-- [FreeBSD 15.2-Release Announcement](https://www.freebsd.org/releases/15.2R/announce/)
-- [DDEKit and DDE for Linux – Compile and Run Linux Drivers on Non-Linux OS&#39;s](https://os.inf.tu-dresden.de/ddekit/)
-- [Can you tell human code from AI code?](https://news.ycombinator.com/item?id=51058579)
-- [What field of studywould best position you for the future what would it be?](https://news.ycombinator.com/item?id=51058573)
-- [Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
-- [Who pays US tariffs? New evidence from import transactions](https://www.federalreserve.gov/econres/ifdp/did-foreigners-pay-americas-tariffs-quantity-discounts-buyer-welfare-and-incomplete-pass-through.htm)
-- [Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight](https://github.com/sim-museum/serious-games-week)
-- [Show HN: Macwho privacy focused Mac address vendor lookup](https://github.com/parvez/macwho)
-- [OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4&#39;s EXT4 / F2FS / Btrfs / XFS](https://www.phoronix.com/review/bcachefs-openzfs-2026)
+- [Show HN: DLP in Miser AI Gateway](https://rajeev.me/writing/miser-dlp-ai-gateway)
+- [OSMates, Parallels Alternative for macOS](https://osmates.com/)
+- [Guardrails as API: What Go 1.28&#39;s .vet Files Change About Library Design](https://towardsdev.com/guardrails-as-api-what-go-1-28s-vet-files-change-about-library-design-35fa21d84cd3)
+- [Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)
+- [Video Filters Who Took Down Anna&#39;s Archive? [video]](https://www.youtube.com/watch?v=9C9BfaGgDDM)
+- [Disruption of writing processes by the semanticity of background speech &lpar;2012&rpar;](https://pubmed.ncbi.nlm.nih.gov/22283509/)
+- [Here we go again IBM: Ansible Galaxy is down](https://galaxy.ansible.com/)
+- [Can AI fight cyber attacks?](https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313)
+- [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
+- [OpenAI proves the non-rank part of BSD as well](https://github.com/openai/math/blob/main/CONTENTS.md)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [FTLC is a _fast_ C and C++ compiler](https://github.com/rysana-os/ftlc)
-- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
-- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
-- [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
-- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-- [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
-- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
-- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
-- [Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
+- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
+- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+- [OSAI Defense](https://osaidefense.org/)
+- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
+- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
+- [Meta-review identifies what works and what doesn&#39;t, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
+- [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

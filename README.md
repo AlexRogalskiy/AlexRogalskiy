@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Show HN: DLP in Miser AI Gateway](https://rajeev.me/writing/miser-dlp-ai-gateway)
-- [OSMates, Parallels Alternative for macOS](https://osmates.com/)
-- [Guardrails as API: What Go 1.28&#39;s .vet Files Change About Library Design](https://towardsdev.com/guardrails-as-api-what-go-1-28s-vet-files-change-about-library-design-35fa21d84cd3)
-- [Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)
-- [Video Filters Who Took Down Anna&#39;s Archive? [video]](https://www.youtube.com/watch?v=9C9BfaGgDDM)
-- [Disruption of writing processes by the semanticity of background speech &lpar;2012&rpar;](https://pubmed.ncbi.nlm.nih.gov/22283509/)
-- [Here we go again IBM: Ansible Galaxy is down](https://galaxy.ansible.com/)
-- [Can AI fight cyber attacks?](https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313)
-- [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
-- [OpenAI proves the non-rank part of BSD as well](https://github.com/openai/math/blob/main/CONTENTS.md)
+- [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
+- [What size EC2 machine should you use for DuckDB?](https://www.robinlinacre.com/duckdb_2_ec2_scaling/)
+- [30 years on Linux, and where I&#39;m going from there](https://chronicles.mad-scientist.club/tales/xxx/)
+- [Cross-compile portable Rust binaries without Docker, GCC, etc.](https://cargo-portable.netlify.app/)
+- [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
+- [iPhone 18 Pro Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/)
+- [Show HN: Visualize the changes your agent made](https://github.com/lunox-work/vibegarden)
+- [History of Dice Heroes &lpar;is a history of my adult life&rpar;](https://vlaaad.github.io/history-of-dice-heroes)
+- [WhiteWind is shutting down on March 31, 2027](https://whtwnd.com/whtwnd.com/3n5p7ft7f3r2i)
+- [Show HN: Statusflat – a status page that doesn&#39;t charge per subscriber](https://statusflat.com)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

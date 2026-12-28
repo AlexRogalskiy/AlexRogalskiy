@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
-- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
-- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-- [New Model Decay](https://jeremycai.com/writing/new-model-decay)
-- [OSAI Defense](https://osaidefense.org/)
-- [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
-- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
-- [Meta-review identifies what works and what doesn&#39;t, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
-- [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
+- [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
+- [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
+- [I&#39;m Exhausted](https://news.ycombinator.com/item?id=51083345)
+- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+- [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/)
+- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+- [Researchers use RH lean formalization to leap frog Qwens&#39;s math abilities](https://arxiv.org/abs/2612.32252)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

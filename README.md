@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [South Africa v England: second Test, day two – live](https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live)
-- [Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live](https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live)
-- [Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor](https://www.theguardian.com/commentisfree/2026/dec/27/inspector-of-prisons-drugs-crime-gangs-england-wales)
-- [Australia v New Zealand: third men’s Test, day two – as it happened](https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates)
-- [Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns](https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor)
-- [Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap](https://www.theguardian.com/culture/video/2026/dec/23/coming-to-america-v-culinary-class-wars-the-perfect-betwixtmas-watch-the-close-up-culture-swap)
-- [UK police chiefs call for powers to seize licences of drug-drivers at the roadside](https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside)
-- [Pig farrowing crates to be phased out in EU after outcry over animals in cages](https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages)
-- [Drug-driving has a high price – but rollout of roadside tests offers hope](https://www.theguardian.com/uk-news/2026/dec/27/uphill-battle-against-drug-driving-britain-police-operation-limit)
-- [The best year: Taskmaster, Peep Show, David Cameron piggate? It’s no contest – 2015 was the funniest year of all | Sara Pascoe](https://www.theguardian.com/commentisfree/2026/dec/27/the-best-year-2015-taskmaster-peep-show-chewing-gum-sara-pascoe)
+- [Rome’s council blazes a trail by transforming squats into affordable social housing](https://www.theguardian.com/society/2026/dec/28/rome-council-squats-affordable-social-housing-porto-fluviale)
+- [The Slip by Lucas Schaefer review – does this hit US debut pack a punch?](https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch)
+- [South Africa v England: second men’s cricket Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live)
+- [Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates](https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates)
+- [Sikh temple shooting in northern California injures at least six](https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california)
+- [Ousted prime minister Sheikh Hasina denied entry into Bangladesh](https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh)
+- [Dolphins: My Close Encounters review – a beautiful love letter to the underwater world](https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review)
+- [How to survive the limbo between Christmas and new year? Never, ever try to change a ‘festive tradition’ | Emma Brockes](https://www.theguardian.com/commentisfree/2026/dec/28/christmas-new-year-limbo-festive-tradition-teens-screens)
+- [Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo](https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo)
+- [Century-maker Tom Blundell puts New Zealand in driving seat as Australia wilt in heat](https://www.theguardian.com/sport/2026/dec/28/australia-new-zealand-third-test-boxing-day-three-report)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

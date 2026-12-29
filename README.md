@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Rome’s council blazes a trail by transforming squats into affordable social housing](https://www.theguardian.com/society/2026/dec/28/rome-council-squats-affordable-social-housing-porto-fluviale)
-- [The Slip by Lucas Schaefer review – does this hit US debut pack a punch?](https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch)
-- [South Africa v England: second men’s cricket Test, day three – live](https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live)
-- [Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates](https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates)
-- [Sikh temple shooting in northern California injures at least six](https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california)
-- [Ousted prime minister Sheikh Hasina denied entry into Bangladesh](https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh)
-- [Dolphins: My Close Encounters review – a beautiful love letter to the underwater world](https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review)
-- [How to survive the limbo between Christmas and new year? Never, ever try to change a ‘festive tradition’ | Emma Brockes](https://www.theguardian.com/commentisfree/2026/dec/28/christmas-new-year-limbo-festive-tradition-teens-screens)
-- [Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo](https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo)
-- [Century-maker Tom Blundell puts New Zealand in driving seat as Australia wilt in heat](https://www.theguardian.com/sport/2026/dec/28/australia-new-zealand-third-test-boxing-day-three-report)
+- [South Africa v England: second men’s cricket Test, day four – live](https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live)
+- [Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live](https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting)
+- [Pro-Cuba rallies held across Australia to denounce US military strikes](https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes)
+- [Tom Jenkins’s best sport photographs of 2026](https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026)
+- [Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin](https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca)
+- [Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test](https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions)
+- [Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test](https://www.theguardian.com/sport/2026/dec/29/australia-new-zealand-third-test-boxing-day-four-report)
+- [The relationship that made me: Miriam, my fitness instructor, who taught me the secret of commitment](https://www.theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment)
+- [Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026](https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026)
+- [The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin](https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

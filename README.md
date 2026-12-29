@@ -355,6 +355,9 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Apple’s biggest AI advantage is Silicon, not Siri](https://www.computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html)
+- [12 times attackers exploited critical AI-discovered bugs in 2026](https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html)
+- [EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027](https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html)
 - [20 don’t-miss Microsoft 365 features introduced in 2026](https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html)
 - [It’s time for Microsoft to live up to its data center promises](https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html)
 - [20 awesome Android app discoveries from 2026](https://www.computerworld.com/article/3618955/android-apps-2026.html)
@@ -362,9 +365,6 @@
 - [Apple won the enterprise argument. Now the work begins](https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html)
 - [Your AI coding agent’s next skill could be a malware delivery system](https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html)
 - [Apple’s Christmas miracle: Essential security updates for everyone](https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html)
-- [Decision models: The AI model family that doesn’t overthink](https://www.computerworld.com/article/4264402/decision-models-the-ai-model-family-that-doesnt-overthink.html)
-- [Anthropic’s Claude 5.6 models may quietly switch to older versions](https://www.computerworld.com/article/4264391/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions.html)
-- [8 Android tips you shouldn’t miss from 2026](https://www.computerworld.com/article/1711923/android-tips-2026.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

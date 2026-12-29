@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
-- [What size EC2 machine should you use for DuckDB?](https://www.robinlinacre.com/duckdb_2_ec2_scaling/)
-- [30 years on Linux, and where I&#39;m going from there](https://chronicles.mad-scientist.club/tales/xxx/)
-- [Cross-compile portable Rust binaries without Docker, GCC, etc.](https://cargo-portable.netlify.app/)
-- [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
-- [iPhone 18 Pro Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/)
-- [Show HN: Visualize the changes your agent made](https://github.com/lunox-work/vibegarden)
-- [History of Dice Heroes &lpar;is a history of my adult life&rpar;](https://vlaaad.github.io/history-of-dice-heroes)
-- [WhiteWind is shutting down on March 31, 2027](https://whtwnd.com/whtwnd.com/3n5p7ft7f3r2i)
-- [Show HN: Statusflat – a status page that doesn&#39;t charge per subscriber](https://statusflat.com)
+- [Bakers bemoan impossible cake designs inspired by AI](https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai)
+- [The UK Hoover free flights promotion of 1992](https://en.wikipedia.org/wiki/Hoover_free_flights_promotion)
+- [DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark](https://twitter.com/zksecurityXYZ/status/2137707657607979038)
+- [Tsinghua&#39;s 38-step SHA-512 collision attack: numbers vs. production impact](https://quantumauditlab.com/en/articles/sha-512-38-step-collision-attack-explained/)
+- [Show HN: I compiled a neural network into CSS and got 97.52% on MNIST](https://github.com/0xyjad/cssneuralnets)
+- [It&#39;s the End of the Academic World as We Know It](https://gkallis.substack.com/p/its-the-end-of-the-academic-world)
+- [What if the problem with generative AI isnt Model Size](https://aai.unitedfor.help/)
+- [8-bit shooter / 3 days / FERROX documentary [video]](https://www.youtube.com/watch?v=euwoFQpV_P4)
+- [This week in Pinnacle: Pinnacle starts on a OnePlus 15](https://pinnacle-os.eu/blog/oneplus-15/)
+- [AMD EPYC 9006 SP8 Server CPUs Now in Production](https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

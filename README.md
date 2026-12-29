@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
-- [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
-- [I&#39;m Exhausted](https://news.ycombinator.com/item?id=51083345)
-- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
-- [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/)
-- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-- [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-- [Researchers use RH lean formalization to leap frog Qwens&#39;s math abilities](https://arxiv.org/abs/2612.32252)
+- [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+- [rm -rf /usr &lpar;2011&rpar;](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+- [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
+- [Every &quot;rogue AI&quot; incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
+- [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+- [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
+- [OpenRouter for Uncensored Models](https://openuncensored.com)
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- [Humane](https://www.yanirnulman.com/humane)
+- [Inference Cooperative](https://inference.coop/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

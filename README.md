@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [Building a joyful and extensive font-testing machine](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
-- [rm -rf /usr &lpar;2011&rpar;](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
-- [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
-- [Every &quot;rogue AI&quot; incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
-- [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
-- [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
-- [OpenRouter for Uncensored Models](https://openuncensored.com)
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
-- [Humane](https://www.yanirnulman.com/humane)
-- [Inference Cooperative](https://inference.coop/)
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
+- [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
+- [Beating Super Mario Bros. In Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/)
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
+- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+- [String operations are evil](https://boppreh.com/strings)
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

@@ -355,6 +355,9 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [How to manage Windows 11 updates](https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html)
+- [Citrix cloud breach exposes customer data, triggers widespread credential reset warning](https://www.computerworld.com/article/4265527/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-4.html)
+- [99 eye-opening Google Android app tricks from 2026](https://www.computerworld.com/article/3618854/google-android-app-tricks-2026.html)
 - [Apple’s biggest AI advantage is Silicon, not Siri](https://www.computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html)
 - [12 times attackers exploited critical AI-discovered bugs in 2026](https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html)
 - [EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027](https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html)
@@ -362,9 +365,6 @@
 - [It’s time for Microsoft to live up to its data center promises](https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html)
 - [20 awesome Android app discoveries from 2026](https://www.computerworld.com/article/3618955/android-apps-2026.html)
 - [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html)
-- [Apple won the enterprise argument. Now the work begins](https://www.computerworld.com/article/4263524/apple-won-the-enterprise-argument-now-the-work-begins.html)
-- [Your AI coding agent’s next skill could be a malware delivery system](https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html)
-- [Apple’s Christmas miracle: Essential security updates for everyone](https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

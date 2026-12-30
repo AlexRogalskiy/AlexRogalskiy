@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [South Africa v England: second men’s cricket Test, day four – live](https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live)
-- [Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live](https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting)
-- [Pro-Cuba rallies held across Australia to denounce US military strikes](https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes)
-- [Tom Jenkins’s best sport photographs of 2026](https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026)
-- [Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin](https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca)
-- [Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test](https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions)
-- [Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test](https://www.theguardian.com/sport/2026/dec/29/australia-new-zealand-third-test-boxing-day-four-report)
-- [The relationship that made me: Miriam, my fitness instructor, who taught me the secret of commitment](https://www.theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment)
-- [Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026](https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026)
-- [The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin](https://www.theguardian.com/commentisfree/2026/dec/29/best-year-mp-diaries-parliament-2010)
+- [Emma Raducanu confident in body before latest comeback at United Cup](https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback)
+- [Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live](https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates)
+- [Santos goalkeeper Diógenes missing after boat accident at Brazilian resort](https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil)
+- [AI agents could be tasked with running disinformation drives, experts warn](https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation)
+- [How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories](https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories)
+- [Arise, queen Nigella! It’s the ultimate TV quiz of the year](https://www.theguardian.com/tv-and-radio/2026/dec/30/the-ultimate-tv-quiz-of-the-year)
+- [The best sports photos of 2026 and the stories behind them](https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them)
+- [If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott](https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis)
+- [Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say](https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert)
+- [Oxford museum to revamp exhibits to end racist portrayal of cultures](https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Bakers bemoan impossible cake designs inspired by AI](https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai)
-- [The UK Hoover free flights promotion of 1992](https://en.wikipedia.org/wiki/Hoover_free_flights_promotion)
-- [DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark](https://twitter.com/zksecurityXYZ/status/2137707657607979038)
-- [Tsinghua&#39;s 38-step SHA-512 collision attack: numbers vs. production impact](https://quantumauditlab.com/en/articles/sha-512-38-step-collision-attack-explained/)
-- [Show HN: I compiled a neural network into CSS and got 97.52% on MNIST](https://github.com/0xyjad/cssneuralnets)
-- [It&#39;s the End of the Academic World as We Know It](https://gkallis.substack.com/p/its-the-end-of-the-academic-world)
-- [What if the problem with generative AI isnt Model Size](https://aai.unitedfor.help/)
-- [8-bit shooter / 3 days / FERROX documentary [video]](https://www.youtube.com/watch?v=euwoFQpV_P4)
-- [This week in Pinnacle: Pinnacle starts on a OnePlus 15](https://pinnacle-os.eu/blog/oneplus-15/)
-- [AMD EPYC 9006 SP8 Server CPUs Now in Production](https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html)
+- [If AI Killed Coding, Why Am I So Busy?](https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy)
+- [Read &quot;Data and Reality&quot; &lpar;2022&rpar;](https://buttondown.com/hillelwayne/archive/why-you-should-read-data-and-reality/)
+- [Show HN: Zero-ImageMagick CLI and MCP for 2027 App Store Screenshots](https://github.com/founden-bot/app-store-screenshots)
+- [rdmd: Command-line build tool to compiles and executes D source code](https://dlang.org/rdmd.html)
+- [South Korea Blocks Naver&#39;s Takeover of Top Crypto Exchange](https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange)
+- [Show HN: ClipVault – Free macOS clipboard manager with text transforms](https://github.com/creazyadmin/clipvault)
+- [Show HN: I built an app that locks me out of MT5 at my daily limit](https://tradelog.ai/)
+- [An interacting pair of galaxies with ESO 194-39](https://euclid-ec.net/prettypictures/2026-12-30/)
+- [Show HN: MarkSnip – 100% local screenshot annotator with WASM OCR auto-redact](https://marksnip.com/)
+- [Conquering Recursion &lpar;2019&rpar;](https://vector.org.uk/conquering-recursion/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

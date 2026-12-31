@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [Quantum-safe encryption deadlines move to 2027—some as early as March](https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html)
+- [16 tech luminaries we lost in 2026](https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html)
 - [How to manage Windows 11 updates](https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html)
 - [Citrix cloud breach exposes customer data, triggers widespread credential reset warning](https://www.computerworld.com/article/4265527/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-4.html)
 - [99 eye-opening Google Android app tricks from 2026](https://www.computerworld.com/article/3618854/google-android-app-tricks-2026.html)
@@ -363,8 +365,6 @@
 - [EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027](https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html)
 - [20 don’t-miss Microsoft 365 features introduced in 2026](https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html)
 - [It’s time for Microsoft to live up to its data center promises](https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html)
-- [20 awesome Android app discoveries from 2026](https://www.computerworld.com/article/3618955/android-apps-2026.html)
-- [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

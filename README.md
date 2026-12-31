@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [If AI Killed Coding, Why Am I So Busy?](https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy)
-- [Read &quot;Data and Reality&quot; &lpar;2022&rpar;](https://buttondown.com/hillelwayne/archive/why-you-should-read-data-and-reality/)
-- [Show HN: Zero-ImageMagick CLI and MCP for 2027 App Store Screenshots](https://github.com/founden-bot/app-store-screenshots)
-- [rdmd: Command-line build tool to compiles and executes D source code](https://dlang.org/rdmd.html)
-- [South Korea Blocks Naver&#39;s Takeover of Top Crypto Exchange](https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange)
-- [Show HN: ClipVault – Free macOS clipboard manager with text transforms](https://github.com/creazyadmin/clipvault)
-- [Show HN: I built an app that locks me out of MT5 at my daily limit](https://tradelog.ai/)
-- [An interacting pair of galaxies with ESO 194-39](https://euclid-ec.net/prettypictures/2026-12-30/)
-- [Show HN: MarkSnip – 100% local screenshot annotator with WASM OCR auto-redact](https://marksnip.com/)
-- [Conquering Recursion &lpar;2019&rpar;](https://vector.org.uk/conquering-recursion/)
+- [How to Play Go: Rules Explained – Beginner Tutorial on Go Game, Baduk, Weiqi [video]](https://www.youtube.com/watch?v=oZTdT8MQexk)
+- [When Dennis Hopper learned his father faked his death to spy in WWII](https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [Please don&#39;t call, write instead](https://whynophone.com/en)
+- [The iPhone Duo just passed 1.425M folds on our endurance test](https://twitter.com/MMurrayTech/status/2138268615367418223)
+- [BN254 Below 68 Bits [pdf]](https://eprint.iacr.org/2026/3598.pdf)
+- [Tell HN: Security Incident at Zoho](https://news.ycombinator.com/item?id=51130131)
+- [Turn your Mermaid architecture into claymotion](https://suvirbhargav.github.io/claymaid/)
+- [Trump was briefed on Israeli intelligence suggesting Cuba threat](https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/)
+- [If nobody reads the code, why bother with pull requests?](https://www.coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

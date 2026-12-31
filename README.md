@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Emma Raducanu confident in body before latest comeback at United Cup](https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback)
-- [Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live](https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates)
-- [Santos goalkeeper Diógenes missing after boat accident at Brazilian resort](https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil)
-- [AI agents could be tasked with running disinformation drives, experts warn](https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation)
-- [How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories](https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories)
-- [Arise, queen Nigella! It’s the ultimate TV quiz of the year](https://www.theguardian.com/tv-and-radio/2026/dec/30/the-ultimate-tv-quiz-of-the-year)
-- [The best sports photos of 2026 and the stories behind them](https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them)
-- [If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott](https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis)
-- [Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say](https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert)
-- [Oxford museum to revamp exhibits to end racist portrayal of cultures](https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures)
+- [Cold health alert for all England as Storm Eric to bring snow and high winds to UK](https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office)
+- [You be the judge: should my wife stop leaving cups all over the house?](https://www.theguardian.com/lifeandstyle/2026/dec/31/you-be-the-judge-should-my-wife-stop-leaving-cups-all-over-the-house)
+- [Back of the net: can you identify these football moments from behind the goal? – quiz](https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz)
+- [Police issue warning as viral ‘mog battles’ descend on Britain’s high streets](https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets)
+- [Scientists taking ingenious steps in search for aliens](https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens)
+- [‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’](https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music)
+- [‘We miss her every day’: anger grows in Cameroon over soaring femicide rates](https://www.theguardian.com/global-development/2026/dec/31/cameroon-africa-femicide-domestic-violence-law-women-girls)
+- [January transfer window 2027: what every Premier League club wants](https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants)
+- [Rehearsals for a Revolution review – powerfully personal picture of Iranian history](https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran)
+- [Berlin’s low-key river island: a tour of Moabit, the central neighbourhood surrounded by water](https://www.theguardian.com/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

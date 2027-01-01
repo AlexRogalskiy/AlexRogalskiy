@@ -355,6 +355,8 @@
 ### _ComputerWorld posts_
 
 <!-- COMPUTERWORLD-POST-LIST:START -->
+- [10 top Google Workspace features from 2026](https://www.computerworld.com/article/4265030/top-google-workspace-features-from-2026.html)
+- [6 invaluable Android security tips from 2026](https://www.computerworld.com/article/4261371/android-security-tips-2026.html)
 - [Quantum-safe encryption deadlines move to 2027—some as early as March](https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html)
 - [16 tech luminaries we lost in 2026](https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html)
 - [How to manage Windows 11 updates](https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html)
@@ -363,8 +365,6 @@
 - [Apple’s biggest AI advantage is Silicon, not Siri](https://www.computerworld.com/article/4264381/apples-biggest-ai-advantage-is-silicon-not-siri.html)
 - [12 times attackers exploited critical AI-discovered bugs in 2026](https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html)
 - [EU ‘gatekeeper’ ruling for Azure and AWS could give IT negotiating power in 2027](https://www.computerworld.com/article/4264504/eu-gatekeeper-ruling-for-azure-and-aws-could-give-it-negotiating-power-in-2027.html)
-- [20 don’t-miss Microsoft 365 features introduced in 2026](https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html)
-- [It’s time for Microsoft to live up to its data center promises](https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html)
 <!-- COMPUTERWORLD-POST-LIST:END -->
 
 ### _Information Week posts_

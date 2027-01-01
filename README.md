@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [How to Play Go: Rules Explained – Beginner Tutorial on Go Game, Baduk, Weiqi [video]](https://www.youtube.com/watch?v=oZTdT8MQexk)
-- [When Dennis Hopper learned his father faked his death to spy in WWII](https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [Please don&#39;t call, write instead](https://whynophone.com/en)
-- [The iPhone Duo just passed 1.425M folds on our endurance test](https://twitter.com/MMurrayTech/status/2138268615367418223)
-- [BN254 Below 68 Bits [pdf]](https://eprint.iacr.org/2026/3598.pdf)
-- [Tell HN: Security Incident at Zoho](https://news.ycombinator.com/item?id=51130131)
-- [Turn your Mermaid architecture into claymotion](https://suvirbhargav.github.io/claymaid/)
-- [Trump was briefed on Israeli intelligence suggesting Cuba threat](https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/)
-- [If nobody reads the code, why bother with pull requests?](https://www.coderabbit.ai/blog/if-nobody-reads-the-code-why-bother-with-pull-requests)
+- [Reassessing AI II](https://blog.avas.space/reassessing-ai-2/)
+- [UK bans sale of cigarettes and other tobacco products to anyone born after 2008](https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008)
+- [Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](https://arxiv.org/abs/2612.49813)
+- [My first zine vs. my latest zines](https://maxbanshees.bearblog.dev/my-first-zine-vs-my-latest-zines/)
+- [Combat as Preparation](https://brackish-draught.bearblog.dev/combat-as-preparation/)
+- [Watchgoose: A Watchman-like file watcher](https://watchgoose.dev/)
+- [A free tool to score PCB routing quality](https://hyphantria.com/copperbench/)
+- [Show HN: Turn any product URL or GitHub release into a 7-day launch sprint](https://marketmindhq.pages.dev/tools/url-to-campaign/)
+- [A Lichess hash collision bug turning wins into draws](https://healeycodes.com/a-rare-lichess-bug-is-turning-wins-into-draws)
+- [Why Italians Eat Lentils on New Year&#39;s Eve](https://www.repubblica.it/en/europe/food-travel/2027/01/01/news/why_italians_eat_lentils_on_new_years_eve-425836228/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

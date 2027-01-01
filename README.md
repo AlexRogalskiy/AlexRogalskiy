@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [Cold health alert for all England as Storm Eric to bring snow and high winds to UK](https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office)
-- [You be the judge: should my wife stop leaving cups all over the house?](https://www.theguardian.com/lifeandstyle/2026/dec/31/you-be-the-judge-should-my-wife-stop-leaving-cups-all-over-the-house)
-- [Back of the net: can you identify these football moments from behind the goal? – quiz](https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz)
-- [Police issue warning as viral ‘mog battles’ descend on Britain’s high streets](https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets)
-- [Scientists taking ingenious steps in search for aliens](https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens)
-- [‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’](https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music)
-- [‘We miss her every day’: anger grows in Cameroon over soaring femicide rates](https://www.theguardian.com/global-development/2026/dec/31/cameroon-africa-femicide-domestic-violence-law-women-girls)
-- [January transfer window 2027: what every Premier League club wants](https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants)
-- [Rehearsals for a Revolution review – powerfully personal picture of Iranian history](https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran)
-- [Berlin’s low-key river island: a tour of Moabit, the central neighbourhood surrounded by water](https://www.theguardian.com/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island)
+- [World welcomes in 2027 with sparkling New Year’s Eve celebrations – live](https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates)
+- [Storm Eric ushers in UK new year with snow, ice and wind warnings](https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings)
+- [The Twin review – double Jamie Dornan makes for irresistible fun](https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun)
+- [‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills](https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills)
+- [Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox](https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox)
+- [UK launches tariffs on high-carbon imports to level playing field for domestic firms](https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports)
+- [Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins](https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities)
+- [The 2027 watchlist: six top rugby union talents on track for breakthrough year](https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland)
+- [World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final](https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final)
+- [From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup](https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_

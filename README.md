@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [California Outlaws Free AI Tools That Won&#39;t Tag Your Pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
-- [The Global Impact of El Niño, as Shown in NASA Imagery](https://e360.yale.edu/digest/nasa-satellite-images-2026)
-- [WhatsApp&#39;s Metadata Collection Undermines End-to-End Encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
-- [Computer, Please](https://computerplease.dev/)
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
-- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
-- [BBB&lpar;3, 3&rpar; &gt; 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-- [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-- [Terminal Graphics Kit](https://www.tgk.dev/)
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- [Gemini Neon Nerfed](https://www.nerfcheck.com)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+- [The $25B Eigenvector &lpar;2006&rpar; [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
+- [Open Problems in History](https://historyproblems.com/about)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

@@ -340,16 +340,16 @@
 ### _YCombinator posts_
 
 <!-- YCOMBINATOR-POST-LIST:START -->
-- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
-- [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)
-- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
-- [Gemini Neon Nerfed](https://www.nerfcheck.com)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
-- [The $25B Eigenvector &lpar;2006&rpar; [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
-- [Open Problems in History](https://historyproblems.com/about)
+- [High-Throughput Diffuse Electron Projection Lithography &lpar;DEPL&rpar; [pdf]](https://assets-eu.researchsquare.com/files/rs-9432451/v1_covered_6c6290f6-e629-43bc-b1df-d4662eb038d8.pdf)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+- [StarCraft Ghost Full Game Restored &lpar;Mostly&rpar;](https://ghost.hack.build)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- [OpenAudible has been discontinued](https://openaudible.org/)
+- [Outperforming Rust&#39;s HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
+- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 <!-- YCOMBINATOR-POST-LIST:END -->
 
 ### _ComputerWorld posts_

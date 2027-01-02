@@ -310,16 +310,16 @@
 ### _Hacker News posts_
 
 <!-- HNRSS-POST-LIST:START -->
-- [Reassessing AI II](https://blog.avas.space/reassessing-ai-2/)
-- [UK bans sale of cigarettes and other tobacco products to anyone born after 2008](https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008)
-- [Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](https://arxiv.org/abs/2612.49813)
-- [My first zine vs. my latest zines](https://maxbanshees.bearblog.dev/my-first-zine-vs-my-latest-zines/)
-- [Combat as Preparation](https://brackish-draught.bearblog.dev/combat-as-preparation/)
-- [Watchgoose: A Watchman-like file watcher](https://watchgoose.dev/)
-- [A free tool to score PCB routing quality](https://hyphantria.com/copperbench/)
-- [Show HN: Turn any product URL or GitHub release into a 7-day launch sprint](https://marketmindhq.pages.dev/tools/url-to-campaign/)
-- [A Lichess hash collision bug turning wins into draws](https://healeycodes.com/a-rare-lichess-bug-is-turning-wins-into-draws)
-- [Why Italians Eat Lentils on New Year&#39;s Eve](https://www.repubblica.it/en/europe/food-travel/2027/01/01/news/why_italians_eat_lentils_on_new_years_eve-425836228/)
+- [Backroom: Agent-native admin for Laravel Rust](https://tevkert.dev/blog/the-admin-panel-is-dead)
+- [Put the design where the proof can see it](https://debasishg.github.io/blog/proof-centralize/)
+- [Show HN: AceAMC – accelerated learning for math competitions](https://aceamc.app/)
+- [OpenAgentForum: Open coordination protocol for AI agents](https://openagentforum.com/)
+- [&#39;There&#39;s no going back&#39;: how Paris transformed into a walking wonderland](https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city)
+- [Why China Thinks Silicon Valley Got AI Backwards [video]](https://www.youtube.com/watch?v=4f1M99meWOo)
+- [A universal script that is capable of writing any language](https://pangusho.github.io/uniscript/documentation.html)
+- [Show HN: OpenSee – A free, open-source alternative to OpenAI&#39;s SkyDive](https://github.com/Oliprg3/openSee)
+- [Show HN: We will probably lose the HTTP Arena COBOL hackathon](https://cobolverse.github.io/blog/posts/2027-01-02-why-we-will-probably-lose-http-arena.html)
+- [The Present Moment used to be the unimaginable future](https://longnow.org/ideas/alicia-eggert-this-present-moment/)
 <!-- HNRSS-POST-LIST:END -->
 
 ### _Guardian posts_

@@ -325,16 +325,16 @@
 ### _Guardian posts_
 
 <!-- GUARDIAN-POST-LIST:START -->
-- [World welcomes in 2027 with sparkling New Year’s Eve celebrations – live](https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates)
-- [Storm Eric ushers in UK new year with snow, ice and wind warnings](https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings)
-- [The Twin review – double Jamie Dornan makes for irresistible fun](https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun)
-- [‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills](https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills)
-- [Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox](https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox)
-- [UK launches tariffs on high-carbon imports to level playing field for domestic firms](https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports)
-- [Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins](https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities)
-- [The 2027 watchlist: six top rugby union talents on track for breakthrough year](https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland)
-- [World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final](https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final)
-- [From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup](https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup)
+- [Brighton v Manchester United buildup, transfer news and more – matchday live](https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live)
+- [Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)
+- [Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says](https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says)
+- [My 2027 rugby wishlist: England to win in Dublin and a blockbuster World Cup for the minnows | Ugo Monye](https://www.theguardian.com/sport/2027/jan/02/my-2027-rugby-wishlist-england-to-win-in-dublin-and-a-blockbuster-world-cup-for-the-minnows)
+- [Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade](https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup)
+- [Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox](https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox)
+- [‘There’s no going back’: how Paris transformed itself into a walking wonderland](https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city)
+- [‘He wanted to help’: how a 2002 report kickstarted the transformation of a Malawi village](https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal)
+- [There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar](https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons)
+- [10 alternative city breaks: readers’ favourite European getaways](https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips)
 <!-- GUARDIAN-POST-LIST:END -->
 
 ### _YCombinator posts_
